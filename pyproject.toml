@@ -1,0 +1,28 @@
+[project]
+name = "myassistant"
+version = "0.1.0"
+description = "Local personal assistant with Gmail first, then Weixin integration."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "google-api-python-client>=2.140.0",
+  "google-auth>=2.33.0",
+  "google-auth-oauthlib>=1.2.1",
+  "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[project.scripts]
+myassistant = "myassistant.cli:main"
+
+[build-system]
+requires = ["setuptools>=70.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
