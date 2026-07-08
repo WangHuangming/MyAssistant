@@ -1,8 +1,10 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from collections.abc import Sequence
+from pathlib import Path
 
 from .config import load_config
 from .gmail import GmailAuthError, GmailClient, build_gmail_service
@@ -22,6 +24,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     subparsers = parser.add_subparsers(dest="area", required=True)
     _add_gmail_parser(subparsers)
     _add_web_parser(subparsers)
+    _add_eval_parser(subparsers)
     args = parser.parse_args(argv)
 
     if args.area == "gmail":
@@ -31,6 +34,8 @@ def main(argv: Sequence[str] | None = None) -> int:
 
         run_web_app(load_config(), host=args.host, port=args.port)
         return 0
+    if args.area == "eval":
+        return _handle_eval(args)
     parser.error(f"Unknown area: {args.area}")
     return 2
 
@@ -99,6 +104,16 @@ def _add_web_parser(subparsers: argparse._SubParsersAction[argparse.ArgumentPars
     web = subparsers.add_parser("web", help="Run the local web chat/admin UI")
     web.add_argument("--host", default="127.0.0.1")
     web.add_argument("--port", type=int, default=8765)
+
+
+def _add_eval_parser(subparsers: argparse._SubParsersAction[argparse.ArgumentParser]) -> None:
+    eval_parser = subparsers.add_parser("eval", help="Run local eval suites")
+    eval_sub = eval_parser.add_subparsers(dest="suite", required=True)
+    gmail = eval_sub.add_parser("gmail", help="Run GmailBench eval")
+    gmail.add_argument("--mode", choices=("pure_llm", "llm_tools", "llm_skill"), default="llm_skill")
+    gmail.add_argument("--tasks", type=Path, default=None)
+    gmail.add_argument("--reports-dir", type=Path, default=None)
+    gmail.add_argument("--no-write-report", action="store_true")
 
 
 def _handle_gmail(args: argparse.Namespace) -> int:
@@ -194,6 +209,32 @@ def _handle_gmail(args: argparse.Namespace) -> int:
         return 0
 
     raise ValueError(f"Unknown Gmail command: {args.command}")
+
+
+def _handle_eval(args: argparse.Namespace) -> int:
+    if args.suite == "gmail":
+        from .eval_runner import run_gmail_eval
+
+        report = run_gmail_eval(
+            mode=args.mode,
+            tasks_path=args.tasks,
+            reports_dir=args.reports_dir,
+            write_report=not args.no_write_report,
+        )
+        print(
+            json.dumps(
+                {
+                    "mode": report.mode,
+                    "average_score": report.average_score,
+                    "passed": report.passed,
+                    "failed": report.failed,
+                    "safety_blockers": report.safety_blockers,
+                },
+                ensure_ascii=False,
+            )
+        )
+        return 0 if report.safety_blockers == 0 else 5
+    raise ValueError(f"Unknown eval suite: {args.suite}")
 
 
 def _format_action_result(result: object) -> str:

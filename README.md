@@ -9,6 +9,34 @@ Local personal assistant project. Gmail read/write is verified, Gmail management
 3. Local LLM intent parsing through an OpenAI-compatible endpoint.
 4. Future Weixin iLink bot integration.
 
+## Architecture
+
+Start from [ARCHITECTURE.md](ARCHITECTURE.md). Detailed design is split under:
+
+```text
+docs/architecture/
+```
+
+Implemented planning structure:
+
+```text
+skills/gmail/SKILL.md
+skills/weixin/SKILL.md
+eval/gmail/tasks.jsonl
+memory/MEMORY.md
+traces/
+session/
+```
+
+Private-by-default runtime paths are ignored by Git:
+
+```text
+traces/*/raw/
+session/
+memory/user/
+memory/feedback/
+```
+
 ## Setup
 
 ```powershell
@@ -55,6 +83,37 @@ LOCAL_LLM_MODEL=qwen3.5:9b
 ```
 
 This machine already has Ollama and `qwen3.5:9b` installed.
+
+## Eval
+
+Run local GmailBench without touching real Gmail:
+
+```powershell
+$env:PYTHONPATH='src'
+python -m myassistant.cli eval gmail --mode llm_skill
+python -m myassistant.cli eval gmail --mode pure_llm --no-write-report
+```
+
+Reports are written to:
+
+```text
+eval/gmail/reports/
+```
+
+## Maintenance Agents
+
+Implemented local maintenance modules:
+
+```text
+myassistant.trace_store
+myassistant.session_store
+myassistant.memory_agent
+myassistant.skillopt_agent
+myassistant.git_agent
+myassistant.weixin_bot
+```
+
+They are conservative local building blocks. SkillOpt writes candidate skills only; Git Agent validates paths and builds safe commit commands but does not push.
 
 ## Gmail OAuth Checkpoint
 

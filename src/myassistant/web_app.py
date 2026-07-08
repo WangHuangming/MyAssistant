@@ -9,6 +9,7 @@ from .config import AppConfig
 from .gmail import GmailAuthError, GmailClient, build_gmail_service
 from .local_llm import check_local_llm
 from .local_llm import parse_gmail_intent
+from .skill_loader import load_domain_skill
 
 
 def run_web_app(config: AppConfig, host: str = "127.0.0.1", port: int = 8765) -> None:
@@ -30,7 +31,9 @@ def run_web_app(config: AppConfig, host: str = "127.0.0.1", port: int = 8765) ->
                 payload = json.loads(self.rfile.read(int(self.headers.get("Content-Length", "0"))))
                 message = str(payload.get("message", ""))
                 gmail = _build_gmail_client(config)
-                intent = parse_gmail_intent(config.local_llm_base_url, config.local_llm_model, message)
+                skill = load_domain_skill("gmail")
+                skill_text = skill.content if skill else None
+                intent = parse_gmail_intent(config.local_llm_base_url, config.local_llm_model, message, skill_text=skill_text)
                 response = handle_user_message(message, gmail, llm_intent=intent)
                 self._send_json({"ok": True, "text": response.text, "executed": response.executed})
             except GmailAuthError as exc:
@@ -86,6 +89,9 @@ def _status(config: AppConfig) -> dict[str, Any]:
         gmail_status = {"ok": False, "detail": str(exc)}
     return {
         "gmail": gmail_status,
+        "skills": {
+            "gmail": load_domain_skill("gmail") is not None,
+        },
         "llm": {
             "ok": llm.available,
             "model": llm.configured_model,

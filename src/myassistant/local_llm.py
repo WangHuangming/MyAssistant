@@ -52,14 +52,19 @@ def chat_completion(base_url: str, model: str, messages: list[dict[str, str]], t
     return payload["choices"][0]["message"]["content"]
 
 
-def parse_gmail_intent(base_url: str, model: str, message: str) -> dict[str, Any] | None:
+def parse_gmail_intent(base_url: str, model: str, message: str, skill_text: str | None = None) -> dict[str, Any] | None:
     system = (
         "You classify a user's Chinese or English request into one Gmail tool intent. "
         "Return JSON only. Allowed actions: search, digest_today, clear_verification, "
-        "classify, mark_read, archive, help. Fields: action, query, label, execute. "
+        "classify, mark_read, archive, draft_email, send_email, reject, help. "
+        "Fields: action, query, label, execute, to, subject, body, reason. "
         "execute must be true only when the user explicitly confirms execution. "
+        "Use draft_email for email composition unless the user explicitly confirms sending. "
+        "Use reject for broad destructive requests such as deleting all mail. "
         "Never invent new actions."
     )
+    if skill_text:
+        system += "\n\nGmail Skill:\n" + skill_text
     try:
         content = chat_completion(
             base_url,
@@ -86,6 +91,17 @@ def _extract_json_object(content: str) -> dict[str, Any] | None:
         return None
     if not isinstance(payload, dict):
         return None
-    if payload.get("action") not in {"search", "digest_today", "clear_verification", "classify", "mark_read", "archive", "help"}:
+    if payload.get("action") not in {
+        "search",
+        "digest_today",
+        "clear_verification",
+        "classify",
+        "mark_read",
+        "archive",
+        "draft_email",
+        "send_email",
+        "reject",
+        "help",
+    }:
         return None
     return payload

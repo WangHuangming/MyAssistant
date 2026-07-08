@@ -9,4 +9,9 @@ build/
 *.egg-info/
 secrets/
 data/
-
+traces/*/raw/
+session/transcripts/
+session/subagents/
+session/metadata/
+memory/user/
+memory/feedback/

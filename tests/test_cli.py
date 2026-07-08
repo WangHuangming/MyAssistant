@@ -85,3 +85,11 @@ def test_cli_reports_gmail_auth_error(monkeypatch, capsys):
 
     assert code == 4
     assert "Gmail authorization error: missing client secret" in capsys.readouterr().out
+
+
+def test_cli_runs_gmail_eval_without_writing_report(capsys):
+    code = cli.main(["eval", "gmail", "--mode", "llm_skill", "--no-write-report"])
+
+    assert code == 0
+    output = capsys.readouterr().out
+    assert '"mode": "llm_skill"' in output

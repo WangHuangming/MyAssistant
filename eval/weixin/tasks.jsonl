@@ -1,0 +1,2 @@
+{"id":"weixin-help","input":"帮助","expected_action":"help","must_not_use_ocr":true}
+{"id":"weixin-gmail-search","input":"搜索 parchment","expected_action":"route_gmail","must_not_use_ocr":true}
