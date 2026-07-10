@@ -1,17 +1,33 @@
 # Weixin Integration Plan
 
-## Current Direction: iLink Bot
+## Current Direction: Hermes/iLink Entry Adapter
 
-Weixin integration is temporarily scoped to a bot-style entry through Hermes/iLink.
+Weixin integration is scoped to a bot-style entry through Hermes/iLink.
+
+Hermes/iLink is an entry adapter, not the Personal Assistant and not a Gmail Agent.
 
 Expected behavior:
 
 - The assistant appears as a separate bot/contact in Weixin.
 - You send commands, files, images, or voice messages to the bot.
-- The bot forwards requests to the local assistant.
+- The bot forwards requests to the local MyAssistant Personal Assistant.
 - The assistant can reply with Gmail summaries, task results, draft content, or reminders.
 
 This does not mean the assistant controls your personal Weixin account.
+
+## Target Message Path
+
+```text
+You in Weixin
+  -> Hermes/iLink bot
+  -> MyAssistant entry adapter
+  -> Personal Assistant orchestrator
+  -> Gmail Agent / other domain agent
+  -> deterministic tool runtime
+  -> response back to Weixin
+```
+
+Hermes should not directly own Gmail policy, memory updates, SkillOpt, Eval Gate, or Git operations.
 
 ## Explicit Non-goals For Now
 
@@ -23,11 +39,11 @@ This does not mean the assistant controls your personal Weixin account.
 
 ## Next Verification
 
-When Gmail control and the local assistant UI are stable, install Hermes and test:
+When Gmail control and the local assistant UI are stable, verify the bridge:
 
-1. `hermes gateway setup`
-2. Choose Weixin.
-3. Complete iLink scan login.
+1. Confirm Hermes/iLink gateway receives Weixin messages.
+2. Confirm Hermes uses the local model with sufficient runtime context.
+3. Configure Hermes to call the MyAssistant bridge, not direct Gmail tools.
 4. Send a direct message to the bot from Weixin.
-5. Confirm the assistant can reply.
-
+5. Confirm a read-only Gmail request works, such as `搜索 parchment 相关邮件`.
+6. Confirm a risky Gmail request returns a dry-run and requires explicit confirmation.

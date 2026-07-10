@@ -9,6 +9,7 @@ src/myassistant/gmail.py
 src/myassistant/gmail_actions.py
 src/myassistant/local_llm.py
 src/myassistant/web_app.py
+src/myassistant/weixin_bot.py
 ```
 
 ## Tool Contract
@@ -73,3 +74,14 @@ Skills, memory, evals, and settings are control-plane assets.
 - Git Agent commits only whitelisted paths.
 - Background agents receive the smallest tool set required for the task.
 - Tools that write files must validate paths.
+
+## Entry Adapter Permissions
+
+Entry adapters do not receive direct permission to mutate external state.
+
+For Weixin through Hermes/iLink:
+
+- Hermes may call the MyAssistant bridge.
+- Hermes should not call Gmail API directly.
+- Hermes should not edit `skills/`, `memory/`, `eval/`, or Git state directly.
+- MyAssistant remains responsible for confirmation checks before Gmail send, archive, label, mark-read, or cleanup execution.

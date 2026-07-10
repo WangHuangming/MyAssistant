@@ -60,9 +60,12 @@ Status: completed.
 
 ## Phase 7: Weixin Bot
 
-Status: completed.
+Status: in progress.
 
 1. Set up iLink/Hermes bot.
-2. Connect bot messages to Personal Assistant.
-3. Add Weixin Skill runtime.
-4. Add Weixin eval tasks.
+2. Configure Hermes as an entry adapter rather than a business orchestrator.
+3. Connect bot messages to Personal Assistant.
+4. Add Weixin Skill runtime.
+5. Add Weixin eval tasks.
+6. Verify read-only Gmail requests through Weixin.
+7. Verify risky Gmail requests dry-run and require explicit confirmation through Weixin.

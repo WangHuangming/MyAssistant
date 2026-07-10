@@ -4,7 +4,13 @@
 
 The system supports multiple agent roles, but not all roles run during every request.
 
+Entry adapters such as Web UI, CLI, voice, and Hermes/iLink are not agents in this topology. They are communication surfaces that call the Personal Assistant.
+
 ```text
+Entry Adapters
+   Web UI / CLI / voice / Hermes-iLink Weixin bot
+   Pass requests into the Personal Assistant.
+
 1. Subagent
    Scoped helper for one task.
 
@@ -30,6 +36,8 @@ The Personal Assistant owns daily execution:
 
 It is the only agent allowed to perform user-facing business actions.
 
+Hermes/iLink may receive the user's Weixin message, but it must forward Gmail, memory, SkillOpt, and other business requests into the Personal Assistant instead of acting as an independent business agent.
+
 ## Domain Agents
 
 Domain agents may exist for Gmail, Weixin, files, or voice, but they must stay behind the Personal Assistant.
@@ -41,6 +49,17 @@ Domain agent = static role prompt + selected SKILL.md + allowed tools + memory s
 ```
 
 Domain agents should not gain broad filesystem or account authority.
+
+Current domain split:
+
+```text
+Gmail Agent / Gmail Skill
+  -> search, read, summarize, draft, send, label, archive, mark read, cleanup
+
+Weixin Agent / Weixin Skill
+  -> bot-specific response constraints and future Weixin workflows
+  -> no OCR/window-control ownership in the current phase
+```
 
 ## AutoDream-like Memory Agent
 

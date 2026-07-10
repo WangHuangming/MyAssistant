@@ -14,7 +14,16 @@ The assistant must not rely on natural-language instructions alone for dangerous
 
 ## Runtime Layer
 
-The Personal Assistant is the main business agent and the only user-facing orchestrator.
+The Personal Assistant is the main business agent and the only business orchestrator.
+
+User-facing surfaces are split into entry adapters:
+
+- Web UI.
+- CLI.
+- Voice.
+- Weixin bot through Hermes/iLink.
+
+Entry adapters do not own domain behavior. They pass normalized requests to the Personal Assistant and return its response.
 
 Responsibilities:
 
@@ -23,14 +32,27 @@ Responsibilities:
 - Call the local LLM for intent parsing and planning.
 - Execute deterministic tools.
 - Enforce confirmations for risky actions.
-- Present results through Web UI, CLI, voice, or Weixin bot.
+- Present results through the active entry adapter.
 - Record traces for memory consolidation and SkillOpt.
 
 Orchestrator rule:
 
 - The Personal Assistant directly handles user-facing business execution.
+- Hermes/iLink is an external entry adapter for Weixin, not the business orchestrator.
 - Domain agents, Memory Agent, SkillOpt Agent, Eval Gate, and Git Agent are invoked by the Personal Assistant or scheduled maintenance jobs.
 - Maintenance agents must not directly perform user business actions such as sending email or modifying Gmail.
+
+Target Weixin path:
+
+```text
+Weixin bot message
+  -> Hermes/iLink
+  -> MyAssistant entry adapter
+  -> Personal Assistant
+  -> Gmail Agent / Weixin Agent / maintenance workflow
+  -> deterministic tools
+  -> response back through Hermes/iLink
+```
 
 ## Current Domain Scope
 
@@ -43,9 +65,10 @@ Gmail:
 
 Weixin:
 
-- Current direction is iLink/Hermes bot.
+- Current direction is iLink/Hermes bot as an entry adapter.
 - OCR/window control is not part of the current scope.
 - The assistant appears as a separate bot/contact.
+- The bot does not replace the Personal Assistant orchestrator.
 
 ## Local-first Boundary
 

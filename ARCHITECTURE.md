@@ -11,8 +11,16 @@ LLM reasoning should run locally. External services are allowed when the domain 
 ## Architecture Map
 
 ```text
+User Entry Points
+  -> Web UI, CLI, voice, Weixin bot through Hermes/iLink
+
+Entry Adapters
+  -> normalize external messages into Personal Assistant requests
+  -> do not own business logic or long-term memory
+
 Personal Assistant
-  -> user-facing orchestration and daily execution
+  -> business orchestration and daily execution
+  -> the only system component that routes business requests
 
 Domain Skills
   -> Gmail, Weixin, voice, files
@@ -40,6 +48,7 @@ Git Agent
 
 - [Overview](docs/architecture/overview.md)
 - [Agents](docs/architecture/agents.md)
+- [Entry Adapters](docs/architecture/entry-adapters.md)
 - [Skills](docs/architecture/skills.md)
 - [Tool Runtime and Permissions](docs/architecture/tools-permissions.md)
 - [Memory](docs/architecture/memory.md)
@@ -88,7 +97,8 @@ session/
 - Web UI: `python -m myassistant.cli web --port 8765`
 - Gmail CLI: `python -m myassistant.cli gmail ...`
 - Local LLM endpoint: `http://localhost:11434/v1`
-- Current local model: `qwen3.5:9b`
+- Current local model for MyAssistant: configured by `.env`
+- Hermes/iLink Weixin bot: external entry adapter, not the business orchestrator
 
 ## Current Status
 
@@ -119,4 +129,4 @@ Deferred:
 - AutoDream-like Memory Agent.
 - SkillOpt Agent.
 - Git Agent.
-- Hermes/iLink Weixin bot setup.
+- Hermes/iLink to MyAssistant bridge hardening.
