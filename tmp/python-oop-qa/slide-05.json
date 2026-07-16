@@ -1,0 +1,674 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/w1q2dt",
+    "id": "w1q2dt",
+    "slide": 5,
+    "layoutId": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7y1g3ylg",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        92
+      ],
+      "geometry": "rect",
+      "fillColor": "#4285F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/szuxw3m1",
+      "id": "2",
+      "bbox": [
+        52,
+        17,
+        1120,
+        58
+      ],
+      "geometry": "rect",
+      "text": "我们已经会用字典保存数据",
+      "textPreview": "我们已经会用字典保存数据",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "我们已经会用字典保存数据"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "我们已经会用字典保存数据",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "我们已经会用字典保存数据",
+              "fontSize": 30,
+              "color": "#FFFFFF"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t03y583m",
+      "id": "3",
+      "bbox": [
+        52,
+        674,
+        900,
+        24
+      ],
+      "geometry": "rect",
+      "text": "第 1 节",
+      "textPreview": "第 1 节",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "+mn-lt",
+        "color": "#5F6368",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第 1 节"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第 1 节",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "color": "#5F6368",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第 1 节",
+              "fontSize": 12,
+              "color": "#5F6368",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u1cfyd47",
+      "id": "4",
+      "bbox": [
+        62,
+        128,
+        530,
+        40
+      ],
+      "geometry": "rect",
+      "text": "student = {\n  \"name\": \"小林\",\n  \"score\": 86\n}\n\nprint(student[\"name\"])",
+      "textPreview": "student = { |   \"name\": \"小林\", |   \"score\": 86 | } |  | print(student[\"name\"])",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 6,
+        "lines": [
+          {
+            "index": 1,
+            "text": "student = {"
+          },
+          {
+            "index": 2,
+            "text": "  \"name\": \"小林\","
+          },
+          {
+            "index": 3,
+            "text": "  \"score\": 86"
+          },
+          {
+            "index": 4,
+            "text": "}"
+          },
+          {
+            "index": 5,
+            "text": ""
+          },
+          {
+            "index": 6,
+            "text": "print(student[\"name\"])"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "student = {",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "student = {",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "  \"name\": \"小林\",",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "  \"name\": \"小林\",",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "  \"score\": 86",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "  \"score\": 86",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "}",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "}",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "print(student[\"name\"])",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "print(student[\"name\"])",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/f2lg7ils",
+      "id": "5",
+      "bbox": [
+        688,
+        128,
+        530,
+        40
+      ],
+      "geometry": "rect",
+      "text": "class Student:\n  def __init__(self, name, score):\n    self.name = name\n    self.score = score\n\nstudent = Student(\"小林\", 86)",
+      "textPreview": "class Student: |   def __init__(self, name, score): |     self.name = name |     self.score = score |  | student = Student(\"小林\", 86)",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 6,
+        "lines": [
+          {
+            "index": 1,
+            "text": "class Student:"
+          },
+          {
+            "index": 2,
+            "text": "  def __init__(self, name, score):"
+          },
+          {
+            "index": 3,
+            "text": "    self.name = name"
+          },
+          {
+            "index": 4,
+            "text": "    self.score = score"
+          },
+          {
+            "index": 5,
+            "text": ""
+          },
+          {
+            "index": 6,
+            "text": "student = Student(\"小林\", 86)"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "class Student:",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "class Student:",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "  def __init__(self, name, score):",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "  def __init__(self, name, score):",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "    self.name = name",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    self.name = name",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "    self.score = score",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    self.score = score",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "student = Student(\"小林\", 86)",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "student = Student(\"小林\", 86)",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ux0nmd",
+      "id": "6",
+      "bbox": [
+        62,
+        180,
+        530,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F1F3F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/143y9s3i",
+      "id": "7",
+      "bbox": [
+        688,
+        180,
+        530,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F1F3F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a58fmt4n",
+      "id": "8",
+      "bbox": [
+        90,
+        205,
+        474,
+        380
+      ],
+      "geometry": "rect",
+      "text": "字典：数据",
+      "textPreview": "字典：数据",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "字典：数据"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "字典：数据",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "字典：数据",
+              "fontSize": 20,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v6hwvel8",
+      "id": "9",
+      "bbox": [
+        716,
+        205,
+        474,
+        380
+      ],
+      "geometry": "rect",
+      "text": "类：数据 + 行为",
+      "textPreview": "类：数据 + 行为",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "类：数据 + 行为"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "类：数据 + 行为",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "类：数据 + 行为",
+              "fontSize": 20,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

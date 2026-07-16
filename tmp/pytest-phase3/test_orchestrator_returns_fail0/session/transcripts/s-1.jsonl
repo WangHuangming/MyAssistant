@@ -1,0 +1,2 @@
+{"timestamp": "2026-07-16T01:35:29.568138+00:00", "role": "user", "content": "搜索 parchment", "source": "local", "run_id": "9c30be0286544a9ca0b78ab5e21449da"}
+{"timestamp": "2026-07-16T01:35:29.569461+00:00", "role": "assistant", "content": "gmail Agent 尚未启用。", "agent": "gmail", "status": "failed", "run_id": "9c30be0286544a9ca0b78ab5e21449da"}

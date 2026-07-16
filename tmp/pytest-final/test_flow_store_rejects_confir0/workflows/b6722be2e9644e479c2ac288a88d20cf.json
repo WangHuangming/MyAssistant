@@ -1,0 +1,22 @@
+{
+  "id": "b6722be2e9644e479c2ac288a88d20cf",
+  "kind": "gmail_skill",
+  "state": "eval_accepted",
+  "artifacts": [
+    "skills/gmail/candidates/b-SKILL.md"
+  ],
+  "eval_report": [],
+  "confirmation_id": null,
+  "created_at": "2026-07-16T01:41:16.939857+00:00",
+  "updated_at": "2026-07-16T01:41:16.941840+00:00",
+  "events": [
+    {
+      "state": "candidate_created",
+      "timestamp": "2026-07-16T01:41:16.939857+00:00"
+    },
+    {
+      "state": "eval_accepted",
+      "timestamp": "2026-07-16T01:41:16.941840+00:00"
+    }
+  ]
+}

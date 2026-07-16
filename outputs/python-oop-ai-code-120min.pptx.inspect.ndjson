@@ -1,0 +1,299 @@
+{"kind":"deck","id":"pr/py56hi","name":"Deck"}
+{"kind":"layout","layoutId":"9c517c26-8426-4d24-aee3-9c4171eaf7b1","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"e1a9899f-e3a6-4549-a46f-13d015609bfd","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/u3uvy8","slide":1,"title":"PYTHON 基础入门","textShapes":3}
+{"kind":"textbox","id":"sh/0juh0jyl","slide":1,"text":"PYTHON 基础入门","textPreview":"PYTHON 基础入门","textChars":11,"textLines":1,"bbox":[56,62,900,32]}
+{"kind":"textbox","id":"sh/zil07ex0","slide":1,"text":"Python 面向对象：\n读懂 AI 训练代码","textPreview":"Python 面向对象： | 读懂 AI 训练代码","textChars":23,"textLines":2,"bbox":[56,212,1080,150]}
+{"kind":"textbox","id":"sh/ehczy9gf","slide":1,"text":"120 分钟极速课｜3 × 40 分钟","textPreview":"120 分钟极速课｜3 × 40 分钟","textChars":19,"textLines":1,"bbox":[56,390,1000,72]}
+{"kind":"shape","id":"sh/9o3idof2","slide":1,"bbox":[1170,640,110,80]}
+{"kind":"notes","id":"nt/u3uvy8","slide":1,"text":""}
+{"kind":"slide","id":"sl/jmw0a1","slide":2,"title":"今天结束时，你将能读懂这些写法","textShapes":11}
+{"kind":"shape","id":"sh/qhk3qlc7","slide":2,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/dkbm10by","slide":2,"text":"今天结束时，你将能读懂这些写法","textPreview":"今天结束时，你将能读懂这些写法","textChars":15,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/sj2lsvud","slide":2,"text":"课程路线","textPreview":"课程路线","textChars":4,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/3utkvqtg","slide":2,"text":"目标不是成为 OOP 专家，而是看懂训练代码的结构。","textPreview":"目标不是成为 OOP 专家，而是看懂训练代码的结构。","textChars":26,"textLines":1,"bbox":[58,112,1150,58]}
+{"kind":"textbox","id":"sh/it03mlcb","slide":2,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,190,28,42]}
+{"kind":"textbox","id":"sh/5gbmxgbm","slide":2,"text":"model = TinyModel()","textPreview":"model = TinyModel()","textChars":19,"textLines":1,"bbox":[108,190,1080,58]}
+{"kind":"textbox","id":"sh/4v2lobu1","slide":2,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,268,28,42]}
+{"kind":"textbox","id":"sh/nqd47at0","slide":2,"text":"output = model.forward(batch)","textPreview":"output = model.forward(batch)","textChars":29,"textLines":1,"bbox":[108,268,1080,58]}
+{"kind":"textbox","id":"sh/2p43y5sf","slide":2,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,346,28,42]}
+{"kind":"textbox","id":"sh/8fapsj29","slide":2,"text":"optimizer.step()","textPreview":"optimizer.step()","textChars":16,"textLines":1,"bbox":[108,346,1080,58]}
+{"kind":"textbox","id":"sh/tg3q1o3u","slide":2,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,424,28,42]}
+{"kind":"textbox","id":"sh/6ds7qtk3","slide":2,"text":"class TinyModel(BaseModel):","textPreview":"class TinyModel(BaseModel):","textChars":27,"textLines":1,"bbox":[108,424,1080,58]}
+{"kind":"notes","id":"nt/jmw0a1","slide":2,"text":""}
+{"kind":"slide","id":"sl/6v54ud","slide":3,"title":"课程分成三个 40 分钟","textShapes":8}
+{"kind":"shape","id":"sh/29gfe58f","slide":3,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/pwrepkr6","slide":3,"text":"课程分成三个 40 分钟","textPreview":"课程分成三个 40 分钟","textChars":12,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/ovixgfql","slide":3,"text":"课程路线","textPreview":"课程路线","textChars":4,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/f6pwjq94","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,132,28,42]}
+{"kind":"textbox","id":"sh/e5gfa58j","slide":3,"text":"第 1 节：类、对象、属性与方法","textPreview":"第 1 节：类、对象、属性与方法","textChars":16,"textLines":1,"bbox":[108,132,1080,58]}
+{"kind":"textbox","id":"sh/187el0ru","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,210,28,42]}
+{"kind":"textbox","id":"sh/g7yxcvq9","slide":3,"text":"第 2 节：多个对象如何协作","textPreview":"第 2 节：多个对象如何协作","textChars":14,"textLines":1,"bbox":[108,210,1080,58]}
+{"kind":"textbox","id":"sh/z29wvu98","slide":3,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,288,28,42]}
+{"kind":"textbox","id":"sh/y10fmp8n","slide":3,"text":"第 3 节：继承与迷你训练循环","textPreview":"第 3 节：继承与迷你训练循环","textChars":15,"textLines":1,"bbox":[108,288,1080,58]}
+{"kind":"notes","id":"nt/6v54ud","slide":3,"text":""}
+{"kind":"slide","id":"sl/cma9pi","slide":4,"title":"0–40 MIN","textShapes":2}
+{"kind":"textbox","id":"sh/h8vap8vq","slide":4,"text":"0–40 MIN","textPreview":"0–40 MIN","textChars":8,"textLines":1,"bbox":[56,70,1000,32]}
+{"kind":"textbox","id":"sh/u5kbutcz","slide":4,"text":"第 1 节｜对象是什么？","textPreview":"第 1 节｜对象是什么？","textChars":12,"textLines":1,"bbox":[56,230,1040,180]}
+{"kind":"notes","id":"nt/cma9pi","slide":4,"text":""}
+{"kind":"slide","id":"sl/w1q2dt","slide":5,"title":"我们已经会用字典保存数据","textShapes":6}
+{"kind":"shape","id":"sh/7y1g3ylg","slide":5,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/szuxw3m1","slide":5,"text":"我们已经会用字典保存数据","textPreview":"我们已经会用字典保存数据","textChars":12,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/t03y583m","slide":5,"text":"第 1 节","textPreview":"第 1 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/u1cfyd47","slide":5,"text":"student = {\n  \"name\": \"小林\",\n  \"score\": 86\n}\n\nprint(student[\"name\"])","textPreview":"student = { |   \"name\": \"小林\", |   \"score\": 86 | } |  | print(student[\"name\"])","textChars":67,"textLines":6,"bbox":[62,128,530,40]}
+{"kind":"textbox","id":"sh/f2lg7ils","slide":5,"text":"class Student:\n  def __init__(self, name, score):\n    self.name = name\n    self.score = score\n\nstudent = Student(\"小林\", 86)","textPreview":"class Student: |   def __init__(self, name, score): |     self.name = name |     self.score = score |  | student = Student(\"小林\", 86)","textChars":122,"textLines":6,"bbox":[688,128,530,40]}
+{"kind":"shape","id":"sh/g3ux0nmd","slide":5,"bbox":[62,180,530,430]}
+{"kind":"shape","id":"sh/143y9s3i","slide":5,"bbox":[688,180,530,430]}
+{"kind":"textbox","id":"sh/a58fmt4n","slide":5,"text":"字典：数据","textPreview":"字典：数据","textChars":5,"textLines":1,"bbox":[90,205,474,380]}
+{"kind":"textbox","id":"sh/v6hwvel8","slide":5,"text":"类：数据 + 行为","textPreview":"类：数据 + 行为","textChars":9,"textLines":1,"bbox":[716,205,474,380]}
+{"kind":"notes","id":"nt/w1q2dt","slide":5,"text":""}
+{"kind":"slide","id":"sl/2ga32m","slide":6,"title":"类是模板，对象是模板造出的具体实例","textShapes":8}
+{"kind":"shape","id":"sh/onetgjm9","slide":6,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/3m5c7e54","slide":6,"text":"类是模板，对象是模板造出的具体实例","textPreview":"类是模板，对象是模板造出的具体实例","textChars":17,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/2lwbe94j","slide":6,"text":"第 1 节","textPreview":"第 1 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/xsnudo36","slide":6,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,132,28,42]}
+{"kind":"textbox","id":"sh/cretk3ml","slide":6,"text":"类 Student：规定每个学生对象拥有哪些信息","textPreview":"类 Student：规定每个学生对象拥有哪些信息","textChars":24,"textLines":1,"bbox":[108,132,1080,58]}
+{"kind":"textbox","id":"sh/bq5cbyl0","slide":6,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,210,28,42]}
+{"kind":"textbox","id":"sh/qpwbit4f","slide":6,"text":"对象 student：一个具体学生","textPreview":"对象 student：一个具体学生","textChars":17,"textLines":1,"bbox":[108,210,1080,58]}
+{"kind":"textbox","id":"sh/lg7uh832","slide":6,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,288,28,42]}
+{"kind":"textbox","id":"sh/kvyto3mh","slide":6,"text":"同一个类可以创建很多互不相同的对象","textPreview":"同一个类可以创建很多互不相同的对象","textChars":17,"textLines":1,"bbox":[108,288,1080,58]}
+{"kind":"notes","id":"nt/2ga32m","slide":6,"text":""}
+{"kind":"slide","id":"sl/migg3m","slide":7,"title":"先看最小的类","textShapes":9}
+{"kind":"shape","id":"sh/e9ovi18b","slide":7,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/1cfutg7m","slide":7,"text":"先看最小的类","textPreview":"先看最小的类","textChars":6,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/0b6dkbqh","slide":7,"text":"第 1 节","textPreview":"第 1 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/r6xcnmpk","slide":7,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/6l4ve18z","slide":7,"text":"class Student:\n    def __init__(self, name):\n        self.name = name\n\nxiaolin = Student(\"小林\")\nprint(xiaolin.name)","textPreview":"class Student: |     def __init__(self, name): |         self.name = name |  | xiaolin = Student(\"小林\") | print(xiaolin.name)","textChars":114,"textLines":6,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/t8fupw7q","slide":7,"text":"class","textPreview":"class","textChars":5,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/s76dgrq5","slide":7,"text":"定义一个新模板","textPreview":"定义一个新模板","textChars":7,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/jidcjmpo","slide":7,"text":"Student(...)","textPreview":"Student(...)","textChars":12,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/ih4bah83","slide":7,"text":"根据模板创建对象","textPreview":"根据模板创建对象","textChars":8,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"textbox","id":"sh/cne94v6h","slide":7,"text":".name","textPreview":".name","textChars":5,"textLines":1,"bbox":[858,410,330,34]}
+{"kind":"textbox","id":"sh/donax0n2","slide":7,"text":"读取对象的属性","textPreview":"读取对象的属性","textChars":7,"textLines":1,"bbox":[858,448,330,72]}
+{"kind":"notes","id":"nt/migg3m","slide":7,"text":""}
+{"kind":"slide","id":"sl/0l7kqm","slide":8,"title":"self 指向“当前这个对象”","textShapes":7}
+{"kind":"shape","id":"sh/650f2pgn","slide":8,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/t8rexkfy","slide":8,"text":"self 指向“当前这个对象”","textPreview":"self 指向“当前这个对象”","textChars":15,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/s7ix4zyd","slide":8,"text":"第 1 节","textPreview":"第 1 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/fatwzux4","slide":8,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/u9kf6pgj","slide":8,"text":"class Student:\n    def __init__(self, name):\n        self.name = name\n\na = Student(\"小林\")\nb = Student(\"阿杰\")\n\nprint(a.name)  # 小林\nprint(b.name)  # 阿杰","textPreview":"class Student: |     def __init__(self, name): |         self.name = name |  | a = Student(\"小林\") | b = Student(\"阿杰\") |  | print(a.name)  ...","textChars":147,"textLines":9,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/hwby14fa","slide":8,"text":"self.name","textPreview":"self.name","textChars":9,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/gb2x8zyp","slide":8,"text":"每个对象各自保存一份","textPreview":"每个对象各自保存一份","textChars":10,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/bepwnah0","slide":8,"text":"self","textPreview":"self","textChars":4,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/adgfu5gf","slide":8,"text":"调用方法时由 Python 自动传入","textPreview":"调用方法时由 Python 自动传入","textChars":18,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"notes","id":"nt/0l7kqm","slide":8,"text":""}
+{"kind":"slide","id":"sl/76q7cu","slide":9,"title":"方法：对象能够执行的动作","textShapes":9}
+{"kind":"shape","id":"sh/xs7id4ri","slide":9,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/a5wjips7","slide":9,"text":"方法：对象能够执行的动作","textPreview":"方法：对象能够执行的动作","textChars":12,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/b6p0bu9s","slide":9,"text":"第 1 节","textPreview":"第 1 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/kvy1oza9","slide":9,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/lw7ih4ru","slide":9,"text":"class Student:\n    def __init__(self, name, score):\n        self.name = name\n        self.score = score\n\n    def introduce(self):\n        return f\"我是{self.name}，得分{self.score}\"\n\ns = Student(\"小林\", 86)\nprint(s.introduce())","textPreview":"class Student: |     def __init__(self, name, score): |         self.name = name |         self.score = score |  |     def introduce(self...","textChars":220,"textLines":10,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/ytgjm9s3","slide":9,"text":"属性","textPreview":"属性","textChars":2,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/jup0fu9o","slide":9,"text":"对象保存的数据","textPreview":"对象保存的数据","textChars":7,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/0zehcfa5","slide":9,"text":"方法","textPreview":"方法","textChars":2,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/10ni5kra","slide":9,"text":"定义在类中的函数","textPreview":"定义在类中的函数","textChars":8,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"textbox","id":"sh/hwnmdw3e","slide":9,"text":"调用","textPreview":"调用","textChars":2,"textLines":1,"bbox":[858,410,330,34]}
+{"kind":"textbox","id":"sh/gve54r2t","slide":9,"text":"对象.方法()","textPreview":"对象.方法()","textChars":7,"textLines":1,"bbox":[858,448,330,72]}
+{"kind":"notes","id":"nt/76q7cu","slide":9,"text":""}
+{"kind":"slide","id":"sl/fm6n5i","slide":10,"title":"第 1 节小测","textShapes":8}
+{"kind":"shape","id":"sh/zq5oze9o","slide":10,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/0repsjq9","slide":10,"text":"第 1 节小测","textPreview":"第 1 节小测","textChars":7,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/1s761o7u","slide":10,"text":"第 1 节","textPreview":"第 1 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/q1wnm987","slide":10,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[64,140,64,50]}
+{"kind":"textbox","id":"sh/r25ove9s","slide":10,"text":"Student 是类还是对象？","textPreview":"Student 是类还是对象？","textChars":15,"textLines":1,"bbox":[150,140,1040,58]}
+{"kind":"shape","id":"sh/c3epojqd","slide":10,"bbox":[150,206,1040,2]}
+{"kind":"textbox","id":"sh/don6xory","slide":10,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[64,278,64,50]}
+{"kind":"textbox","id":"sh/axg7yd8b","slide":10,"text":"s = Student(\"小林\", 86) 中，s 是什么？","textPreview":"s = Student(\"小林\", 86) 中，s 是什么？","textChars":30,"textLines":1,"bbox":[150,278,1040,58]}
+{"kind":"shape","id":"sh/bypo7ypw","slide":10,"bbox":[150,344,1040,2]}
+{"kind":"textbox","id":"sh/ny5gn2d4","slide":10,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[64,416,64,50]}
+{"kind":"textbox","id":"sh/mdwzuxwj","slide":10,"text":"s.score 和 s.introduce() 有什么区别？","textPreview":"s.score 和 s.introduce() 有什么区别？","textChars":30,"textLines":1,"bbox":[150,416,1040,58]}
+{"kind":"shape","id":"sh/90nypsva","slide":10,"bbox":[150,482,1040,2]}
+{"kind":"notes","id":"nt/fm6n5i","slide":10,"text":""}
+{"kind":"slide","id":"sl/mgrjs4","slide":11,"title":"40–80 MIN","textShapes":2}
+{"kind":"textbox","id":"sh/fypcvelg","slide":11,"text":"40–80 MIN","textPreview":"40–80 MIN","textChars":9,"textLines":1,"bbox":[56,70,1000,32]}
+{"kind":"textbox","id":"sh/gzytoj2l","slide":11,"text":"第 2 节｜对象如何协作？","textPreview":"第 2 节｜对象如何协作？","textChars":13,"textLines":1,"bbox":[56,230,1040,180]}
+{"kind":"notes","id":"nt/mgrjs4","slide":11,"text":""}
+{"kind":"slide","id":"sl/gmmp0l","slide":12,"title":"AI 程序像一支分工明确的队伍","textShapes":11}
+{"kind":"shape","id":"sh/dkvet0jm","slide":12,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/qx4vyl0v","slide":12,"text":"AI 程序像一支分工明确的队伍","textPreview":"AI 程序像一支分工明确的队伍","textChars":15,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/bydcrq1g","slide":12,"text":"第 2 节","textPreview":"第 2 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/ovmdwvip","slide":12,"text":"每个对象只负责一类工作。","textPreview":"每个对象只负责一类工作。","textChars":12,"textLines":1,"bbox":[58,112,1150,58]}
+{"kind":"textbox","id":"sh/pwvup0ja","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,190,28,42]}
+{"kind":"textbox","id":"sh/2tkvul0z","slide":12,"text":"dataset：提供样本","textPreview":"dataset：提供样本","textChars":12,"textLines":1,"bbox":[108,190,1080,58]}
+{"kind":"textbox","id":"sh/3udcnq14","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,268,28,42]}
+{"kind":"textbox","id":"sh/8r6d8fi9","slide":12,"text":"dataloader：组织批次","textPreview":"dataloader：组织批次","textChars":15,"textLines":1,"bbox":[108,268,1080,58]}
+{"kind":"textbox","id":"sh/9sfe1kju","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,346,28,42]}
+{"kind":"textbox","id":"sh/lwfyl43y","slide":12,"text":"model：根据输入计算输出","textPreview":"model：根据输入计算输出","textChars":14,"textLines":1,"bbox":[108,346,1080,58]}
+{"kind":"textbox","id":"sh/kv6hszmt","slide":12,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,424,28,42]}
+{"kind":"textbox","id":"sh/juxgjul8","slide":12,"text":"optimizer：更新模型参数","textPreview":"optimizer：更新模型参数","textChars":16,"textLines":1,"bbox":[108,424,1080,58]}
+{"kind":"notes","id":"nt/gmmp0l","slide":12,"text":""}
+{"kind":"slide","id":"sl/05qd23","slide":13,"title":"对象可以作为参数传递","textShapes":6}
+{"kind":"shape","id":"sh/18jil8nu","slide":13,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/u5szato3","slide":13,"text":"对象可以作为参数传递","textPreview":"对象可以作为参数传递","textChars":10,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/f610jy5o","slide":13,"text":"PYTHON OOP","textPreview":"PYTHON OOP","textChars":10,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/s3qh836x","slide":13,"text":"def train_one_step(model, batch):\n    output = model.forward(batch)\n    return output","textPreview":"def train_one_step(model, batch): |     output = model.forward(batch) |     return output","textChars":85,"textLines":3,"bbox":[62,128,530,40]}
+{"kind":"textbox","id":"sh/t4zyh8ni","slide":13,"text":"class Trainer:\n    def __init__(self, model):\n        self.model = model\n\ntrainer = Trainer(model)","textPreview":"class Trainer: |     def __init__(self, model): |         self.model = model |  | trainer = Trainer(model)","textChars":98,"textLines":5,"bbox":[688,128,530,40]}
+{"kind":"shape","id":"sh/6h8z6to7","slide":13,"bbox":[62,180,530,430]}
+{"kind":"shape","id":"sh/7ihgfy5s","slide":13,"bbox":[688,180,530,430]}
+{"kind":"textbox","id":"sh/czuhknmh","slide":13,"text":"对象也可以成为另一个对象的属性","textPreview":"对象也可以成为另一个对象的属性","textChars":15,"textLines":1,"bbox":[90,205,474,380]}
+{"kind":"textbox","id":"sh/d03itsn2","slide":13,"text":"第 2 节","textPreview":"第 2 节","textChars":5,"textLines":1,"bbox":[716,205,474,380]}
+{"kind":"notes","id":"nt/05qd23","slide":13,"text":""}
+{"kind":"slide","id":"sl/3ldj7i","slide":14,"title":"Dataset：把原始列表包装成对象","textShapes":7}
+{"kind":"shape","id":"sh/10vipoby","slide":14,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/exkze9sn","slide":14,"text":"Dataset：把原始列表包装成对象","textPreview":"Dataset：把原始列表包装成对象","textChars":18,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/zyt0nets","slide":14,"text":"第 2 节","textPreview":"第 2 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/cv2hczah","slide":14,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/dwbil4b2","slide":14,"text":"class TinyDataset:\n    def __init__(self, samples):\n        self.samples = samples\n\n    def get(self, index):\n        return self.samples[index]\n\ndata = TinyDataset([2, 4, 6])\nprint(data.get(1))  # 4","textPreview":"class TinyDataset: |     def __init__(self, samples): |         self.samples = samples |  |     def get(self, index): |         return se...","textChars":199,"textLines":9,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/qtkza9sb","slide":14,"text":"samples","textPreview":"samples","textChars":7,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/rut0jutw","slide":14,"text":"属性：保存全部样本","textPreview":"属性：保存全部样本","textChars":9,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/472h8za5","slide":14,"text":"get","textPreview":"get","textChars":3,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/psbyh4bq","slide":14,"text":"方法：按索引取样本","textPreview":"方法：按索引取样本","textChars":9,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"notes","id":"nt/3ldj7i","slide":14,"text":""}
+{"kind":"slide","id":"sl/vpxvuk","slide":15,"title":"Model：接收输入并产生输出","textShapes":7}
+{"kind":"shape","id":"sh/6twb6l07","slide":15,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/tw7u10jy","slide":15,"text":"Model：接收输入并产生输出","textPreview":"Model：接收输入并产生输出","textChars":15,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/svyd8vid","slide":15,"text":"第 2 节","textPreview":"第 2 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/fypc3q1o","slide":15,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/uxgval03","slide":15,"text":"class TinyModel:\n    def __init__(self, weight):\n        self.weight = weight\n\n    def forward(self, x):\n        return x * self.weight\n\nmodel = TinyModel(0.5)\nprint(model.forward(4))  # 2.0","textPreview":"class TinyModel: |     def __init__(self, weight): |         self.weight = weight |  |     def forward(self, x): |         return x * sel...","textChars":190,"textLines":9,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/h07u50ju","slide":15,"text":"weight","textPreview":"weight","textChars":6,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/gzydcvi9","slide":15,"text":"模型对象的参数","textPreview":"模型对象的参数","textChars":7,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/v2lcr61k","slide":15,"text":"forward","textPreview":"forward","textChars":7,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/a1cby1kz","slide":15,"text":"定义数据怎样向前计算","textPreview":"定义数据怎样向前计算","textChars":10,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"notes","id":"nt/vpxvuk","slide":15,"text":""}
+{"kind":"slide","id":"sl/hn9eot","slide":16,"title":"读调用链时，只问三个问题","textShapes":8}
+{"kind":"shape","id":"sh/jm5czmlg","slide":16,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/knetsr2l","slide":16,"text":"读调用链时，只问三个问题","textPreview":"读调用链时，只问三个问题","textChars":12,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/lonu1c36","slide":16,"text":"第 2 节","textPreview":"第 2 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/6pwbuhkr","slide":16,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,132,28,42]}
+{"kind":"textbox","id":"sh/7a5c3mlc","slide":16,"text":"点号左边是谁？——哪个对象","textPreview":"点号左边是谁？——哪个对象","textChars":13,"textLines":1,"bbox":[108,132,1080,58]}
+{"kind":"textbox","id":"sh/8betwr2x","slide":16,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,210,28,42]}
+{"kind":"textbox","id":"sh/tc7u5w3i","slide":16,"text":"点号右边是什么？——属性还是方法","textPreview":"点号右边是什么？——属性还是方法","textChars":16,"textLines":1,"bbox":[108,210,1080,58]}
+{"kind":"textbox","id":"sh/mtcbixkn","slide":16,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,288,28,42]}
+{"kind":"textbox","id":"sh/nulsr2l8","slide":16,"text":"括号里传入什么？——数据如何流动","textPreview":"括号里传入什么？——数据如何流动","textChars":16,"textLines":1,"bbox":[108,288,1080,58]}
+{"kind":"notes","id":"nt/hn9eot","slide":16,"text":""}
+{"kind":"slide","id":"sl/i764s8","slide":17,"title":"把对象串起来","textShapes":7}
+{"kind":"shape","id":"sh/xwbexo36","slide":17,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/atkfm9kf","slide":17,"text":"把对象串起来","textPreview":"把对象串起来","textChars":6,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/butwvel0","slide":17,"text":"第 2 节","textPreview":"第 2 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/kzmxsj2h","slide":17,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/5kvy1o32","slide":17,"text":"dataset = TinyDataset([2, 4, 6])\nmodel = TinyModel(0.5)\n\nx = dataset.get(1)\ny = model.forward(x)\n\nprint(x)  # 4\nprint(y)  # 2.0","textPreview":"dataset = TinyDataset([2, 4, 6]) | model = TinyModel(0.5) |  | x = dataset.get(1) | y = model.forward(x) |  | print(x)  # 4 | print(y)  #...","textChars":127,"textLines":8,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/ix4fq9kb","slide":17,"text":"第 1 步","textPreview":"第 1 步","textChars":5,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/jydgzelw","slide":17,"text":"dataset 提供 x","textPreview":"dataset 提供 x","textChars":12,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/03ixgzmd","slide":17,"text":"第 2 步","textPreview":"第 2 步","textChars":5,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/14rep43y","slide":17,"text":"model 把 x 变成 y","textPreview":"model 把 x 变成 y","textChars":14,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"notes","id":"nt/i764s8","slide":17,"text":""}
+{"kind":"slide","id":"sl/2hgcv6","slide":18,"title":"第 2 节小测","textShapes":8}
+{"kind":"shape","id":"sh/a9on2p07","slide":18,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/hwfmx4zy","slide":18,"text":"第 2 节小测","textPreview":"第 2 节小测","textChars":7,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/wv654zid","slide":18,"text":"第 2 节","textPreview":"第 2 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/jyx4zeh4","slide":18,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[64,140,64,50]}
+{"kind":"textbox","id":"sh/ixon690j","slide":18,"text":"dataset.get(1) 中，哪个是对象？哪个是方法？","textPreview":"dataset.get(1) 中，哪个是对象？哪个是方法？","textChars":29,"textLines":1,"bbox":[150,140,1040,58]}
+{"kind":"shape","id":"sh/50zm14zu","slide":18,"bbox":[150,206,1040,2]}
+{"kind":"textbox","id":"sh/4zq58zip","slide":18,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[64,278,64,50]}
+{"kind":"textbox","id":"sh/z2d4na1k","slide":18,"text":"model.forward(x) 的输入和输出分别是什么？","textPreview":"model.forward(x) 的输入和输出分别是什么？","textChars":29,"textLines":1,"bbox":[150,278,1040,58]}
+{"kind":"shape","id":"sh/y143u50f","slide":18,"bbox":[150,344,1040,2]}
+{"kind":"textbox","id":"sh/cr2d4j61","slide":18,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[64,416,64,50]}
+{"kind":"textbox","id":"sh/dsvedo76","slide":18,"text":"为什么不把所有工作都写进一个类？","textPreview":"为什么不把所有工作都写进一个类？","textChars":16,"textLines":1,"bbox":[150,416,1040,58]}
+{"kind":"shape","id":"sh/qpkv2tov","slide":18,"bbox":[150,482,1040,2]}
+{"kind":"notes","id":"nt/2hgcv6","slide":18,"text":""}
+{"kind":"slide","id":"sl/4ukuvt","slide":19,"title":"80–120 MIN","textShapes":2}
+{"kind":"textbox","id":"sh/x4jexcrq","slide":19,"text":"80–120 MIN","textPreview":"80–120 MIN","textChars":10,"textLines":1,"bbox":[56,70,1000,32]}
+{"kind":"textbox","id":"sh/a1sv2xsz","slide":19,"text":"第 3 节｜读懂训练代码","textPreview":"第 3 节｜读懂训练代码","textChars":12,"textLines":1,"bbox":[56,230,1040,180]}
+{"kind":"notes","id":"nt/4ukuvt","slide":19,"text":""}
+{"kind":"slide","id":"sl/190uk1","slide":20,"title":"继承：在已有模板上继续扩展","textShapes":6}
+{"kind":"shape","id":"sh/dsn6pof6","slide":20,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/qpc7utgv","slide":20,"text":"继承：在已有模板上继续扩展","textPreview":"继承：在已有模板上继续扩展","textChars":13,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/rq5onex0","slide":20,"text":"PYTHON OOP","textPreview":"PYTHON OOP","textChars":10,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/4nu5sjyp","slide":20,"text":"class BaseModel:\n    def train(self):\n        print(\"进入训练模式\")","textPreview":"class BaseModel: |     def train(self): |         print(\"进入训练模式\")","textChars":61,"textLines":3,"bbox":[62,128,530,40]}
+{"kind":"textbox","id":"sh/po36lofa","slide":20,"text":"class TinyModel(BaseModel):\n    def forward(self, x):\n        return x * 0.5\n\nmodel = TinyModel()\nmodel.train()","textPreview":"class TinyModel(BaseModel): |     def forward(self, x): |         return x * 0.5 |  | model = TinyModel() | model.train()","textChars":111,"textLines":6,"bbox":[688,128,530,40]}
+{"kind":"shape","id":"sh/2lcnq9gj","slide":20,"bbox":[62,180,530,430]}
+{"kind":"shape","id":"sh/3mlojex4","slide":20,"bbox":[688,180,530,430]}
+{"kind":"textbox","id":"sh/8jyp43yt","slide":20,"text":"子类获得基类能力","textPreview":"子类获得基类能力","textChars":8,"textLines":1,"bbox":[90,205,474,380]}
+{"kind":"textbox","id":"sh/9k76x8fe","slide":20,"text":"第 3 节","textPreview":"第 3 节","textChars":5,"textLines":1,"bbox":[716,205,474,380]}
+{"kind":"notes","id":"nt/190uk1","slide":20,"text":""}
+{"kind":"slide","id":"sl/f01ovz","slide":21,"title":"super() 调用父类的初始化","textShapes":7}
+{"kind":"shape","id":"sh/4nytcvih","slide":21,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/jmps3q1w","slide":21,"text":"super() 调用父类的初始化","textPreview":"super() 调用父类的初始化","textChars":16,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/ilgbal0r","slide":21,"text":"第 3 节","textPreview":"第 3 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/tsru90je","slide":21,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/sritgvit","slide":21,"text":"class BaseModel:\n    def __init__(self):\n        self.training = True\n\nclass TinyModel(BaseModel):\n    def __init__(self, weight):\n        super().__init__()\n        self.weight = weight","textPreview":"class BaseModel: |     def __init__(self): |         self.training = True |  | class TinyModel(BaseModel): |     def __init__(self, weigh...","textChars":186,"textLines":8,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/rqpc7q18","slide":21,"text":"super().__init__()","textPreview":"super().__init__()","textChars":18,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/6pgbe50n","slide":21,"text":"先完成父类要求的初始化","textPreview":"先完成父类要求的初始化","textChars":11,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/1grudkja","slide":21,"text":"self.weight","textPreview":"self.weight","textChars":11,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/gfitkfip","slide":21,"text":"再添加子类自己的属性","textPreview":"再添加子类自己的属性","textChars":10,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"notes","id":"nt/f01ovz","slide":21,"text":""}
+{"kind":"slide","id":"sl/cneuxd","slide":22,"title":"训练循环中的四个高频动作","textShapes":10}
+{"kind":"shape","id":"sh/naxsn2do","slide":22,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/ob69g7u9","slide":22,"text":"训练循环中的四个高频动作","textPreview":"训练循环中的四个高频动作","textChars":12,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/9cfa9cvu","slide":22,"text":"第 3 节","textPreview":"第 3 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/el4raxc7","slide":22,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,132,28,42]}
+{"kind":"textbox","id":"sh/zmd8jidc","slide":22,"text":"optimizer.zero_grad()：清空上一轮梯度","textPreview":"optimizer.zero_grad()：清空上一轮梯度","textChars":29,"textLines":1,"bbox":[108,132,1080,58]}
+{"kind":"textbox","id":"sh/0nm9cnux","slide":22,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,210,28,42]}
+{"kind":"textbox","id":"sh/1ovqlsvi","slide":22,"text":"loss = model.loss(batch)：计算损失","textPreview":"loss = model.loss(batch)：计算损失","textChars":29,"textLines":1,"bbox":[108,210,1080,58]}
+{"kind":"textbox","id":"sh/qhkr6dcv","slide":22,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,288,28,42]}
+{"kind":"textbox","id":"sh/rid8fidg","slide":22,"text":"loss.backward()：计算梯度","textPreview":"loss.backward()：计算梯度","textChars":20,"textLines":1,"bbox":[108,288,1080,58]}
+{"kind":"textbox","id":"sh/bmxobmt8","slide":22,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,366,28,42]}
+{"kind":"textbox","id":"sh/alo72hcn","slide":22,"text":"optimizer.step()：更新参数","textPreview":"optimizer.step()：更新参数","textChars":21,"textLines":1,"bbox":[108,366,1080,58]}
+{"kind":"notes","id":"nt/cneuxd","slide":22,"text":""}
+{"kind":"slide","id":"sl/mymkd1","slide":23,"title":"迷你训练循环：先看整体","textShapes":9}
+{"kind":"shape","id":"sh/t0jm5sza","slide":23,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/6ds3adgj","slide":23,"text":"迷你训练循环：先看整体","textPreview":"迷你训练循环：先看整体","textChars":11,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/ry143ih4","slide":23,"text":"第 3 节","textPreview":"第 3 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/4bql8nyd","slide":23,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/5czm18zy","slide":23,"text":"dataset = TinyDataset([2, 4, 6])\nmodel = TinyModel(0.5)\noptimizer = TinyOptimizer(model)\n\nfor i in range(3):\n    batch = dataset.get(i)\n    output = model.forward(batch)\n    loss = model.loss(output, batch)\n    optimizer.step(loss)","textPreview":"dataset = TinyDataset([2, 4, 6]) | model = TinyModel(0.5) | optimizer = TinyOptimizer(model) |  | for i in range(3): |     batch = datase...","textChars":231,"textLines":9,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/i9836d0n","slide":23,"text":"创建对象","textPreview":"创建对象","textChars":4,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/jah4zih8","slide":23,"text":"dataset / model / optimizer","textPreview":"dataset / model / optimizer","textChars":27,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/w7ql43ih","slide":23,"text":"循环","textPreview":"循环","textChars":2,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/h8zmx8z2","slide":23,"text":"重复读取、计算、更新","textPreview":"重复读取、计算、更新","textChars":10,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"textbox","id":"sh/1cfydove","slide":23,"text":"数据流","textPreview":"数据流","textChars":3,"textLines":1,"bbox":[858,410,330,34]}
+{"kind":"textbox","id":"sh/gb6h4jut","slide":23,"text":"batch → output → loss","textPreview":"batch → output → loss","textChars":21,"textLines":1,"bbox":[858,448,330,72]}
+{"kind":"notes","id":"nt/mymkd1","slide":23,"text":""}
+{"kind":"slide","id":"sl/gi2egp","slide":24,"title":"逐行追踪一次训练","textShapes":9}
+{"kind":"shape","id":"sh/sv6hcfah","slide":24,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/rax0jatw","slide":24,"text":"逐行追踪一次训练","textPreview":"逐行追踪一次训练","textChars":8,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/q9oza5sb","slide":24,"text":"第 3 节","textPreview":"第 3 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"shape","id":"sh/58fih0bq","slide":24,"bbox":[58,126,760,486]}
+{"kind":"textbox","id":"sh/476h8va5","slide":24,"text":"batch = dataset.get(i)\n# 取出一批数据\n\noutput = model.forward(batch)\n# 模型计算预测\n\nloss = model.loss(output, batch)\n# 比较预测与目标\n\noptimizer.step(loss)\n# 根据损失更新模型","textPreview":"batch = dataset.get(i) | # 取出一批数据 |  | output = model.forward(batch) | # 模型计算预测 |  | loss = model.loss(output, batch) | # 比较预测与目标 |  | op...","textChars":148,"textLines":11,"bbox":[86,150,706,438]}
+{"kind":"textbox","id":"sh/36x0fqt0","slide":24,"text":"读法","textPreview":"读法","textChars":2,"textLines":1,"bbox":[858,146,330,34]}
+{"kind":"textbox","id":"sh/i5oz6lsf","slide":24,"text":"先找点号左侧对象","textPreview":"先找点号左侧对象","textChars":8,"textLines":1,"bbox":[858,184,330,72]}
+{"kind":"textbox","id":"sh/94jid4ba","slide":24,"text":"再看","textPreview":"再看","textChars":2,"textLines":1,"bbox":[858,278,330,34]}
+{"kind":"textbox","id":"sh/o3qhkzap","slide":24,"text":"方法名表达的动作","textPreview":"方法名表达的动作","textChars":8,"textLines":1,"bbox":[858,316,330,72]}
+{"kind":"textbox","id":"sh/ihcjip03","slide":24,"text":"最后","textPreview":"最后","textChars":2,"textLines":1,"bbox":[858,410,330,34]}
+{"kind":"textbox","id":"sh/jilkru1o","slide":24,"text":"追踪返回值去了哪里","textPreview":"追踪返回值去了哪里","textChars":9,"textLines":1,"bbox":[858,448,330,72]}
+{"kind":"notes","id":"nt/gi2egp","slide":24,"text":""}
+{"kind":"slide","id":"sl/p9agpy","slide":25,"title":"最终挑战：请标出五类元素","textShapes":10}
+{"kind":"shape","id":"sh/6l83mdwv","slide":25,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/dojmhsf6","slide":25,"text":"最终挑战：请标出五类元素","textPreview":"最终挑战：请标出五类元素","textChars":12,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/snalonel","slide":25,"text":"第 3 节","textPreview":"第 3 节","textChars":5,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/fa14j2xc","slide":25,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[64,140,64,50]}
+{"kind":"textbox","id":"sh/e9s3axwr","slide":25,"text":"哪些行定义了类？","textPreview":"哪些行定义了类？","textChars":8,"textLines":1,"bbox":[150,140,1040,58]}
+{"kind":"shape","id":"sh/1cjmlsfi","slide":25,"bbox":[150,206,1040,2]}
+{"kind":"textbox","id":"sh/0balcnex","slide":25,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[64,278,64,50]}
+{"kind":"textbox","id":"sh/vexk7yx8","slide":25,"text":"哪些变量保存对象？","textPreview":"哪些变量保存对象？","textChars":9,"textLines":1,"bbox":[150,278,1040,58]}
+{"kind":"shape","id":"sh/uto3etwn","slide":25,"bbox":[150,344,1040,2]}
+{"kind":"textbox","id":"sh/gfqt4z2x","slide":25,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[64,416,64,50]}
+{"kind":"textbox","id":"sh/hgzax43i","slide":25,"text":"哪些是属性访问？哪些是方法调用？","textPreview":"哪些是属性访问？哪些是方法调用？","textChars":16,"textLines":1,"bbox":[150,416,1040,58]}
+{"kind":"shape","id":"sh/ud8b2pkr","slide":25,"bbox":[150,482,1040,2]}
+{"kind":"textbox","id":"sh/vehsvulc","slide":25,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[64,554,64,50]}
+{"kind":"textbox","id":"sh/43qt8z2t","slide":25,"text":"TinyModel 继承了哪个类？","textPreview":"TinyModel 继承了哪个类？","textChars":17,"textLines":1,"bbox":[150,554,1040,58]}
+{"kind":"shape","id":"sh/54ja143e","slide":25,"bbox":[150,620,1040,2]}
+{"kind":"notes","id":"nt/p9agpy","slide":25,"text":""}
+{"kind":"slide","id":"sl/uzc5q9","slide":26,"title":"遇到真实 AI 代码，按这个顺序读","textShapes":10}
+{"kind":"shape","id":"sh/94nml076","slide":26,"bbox":[0,0,1280,92]}
+{"kind":"textbox","id":"sh/m1c3a58f","slide":26,"text":"遇到真实 AI 代码，按这个顺序读","textPreview":"遇到真实 AI 代码，按这个顺序读","textChars":17,"textLines":1,"bbox":[52,17,1120,58]}
+{"kind":"textbox","id":"sh/7254jap0","slide":26,"text":"课程总结","textPreview":"课程总结","textChars":4,"textLines":1,"bbox":[52,674,900,24]}
+{"kind":"textbox","id":"sh/w7elgfqh","slide":26,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,132,28,42]}
+{"kind":"textbox","id":"sh/h8nmpk72","slide":26,"text":"先圈出 class：有哪些角色","textPreview":"先圈出 class：有哪些角色","textChars":15,"textLines":1,"bbox":[108,132,1080,58]}
+{"kind":"textbox","id":"sh/u5w3e58r","slide":26,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,210,28,42]}
+{"kind":"textbox","id":"sh/v654napc","slide":26,"text":"再圈出 = Class(...)：创建了哪些对象","textPreview":"再圈出 = Class(...)：创建了哪些对象","textChars":24,"textLines":1,"bbox":[108,210,1080,58]}
+{"kind":"textbox","id":"sh/cbul4bqd","slide":26,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,288,28,42]}
+{"kind":"textbox","id":"sh/xc3mdgry","slide":26,"text":"再追踪 对象.方法(...)：谁让谁做了什么","textPreview":"再追踪 对象.方法(...)：谁让谁做了什么","textChars":22,"textLines":1,"bbox":[108,288,1080,58]}
+{"kind":"textbox","id":"sh/1c7uxkfa","slide":26,"text":"•","textPreview":"•","textChars":1,"textLines":1,"bbox":[68,366,28,42]}
+{"kind":"textbox","id":"sh/gryt4zep","slide":26,"text":"最后看循环：这些动作按什么顺序重复","textPreview":"最后看循环：这些动作按什么顺序重复","textChars":17,"textLines":1,"bbox":[108,366,1080,58]}
+{"kind":"notes","id":"nt/uzc5q9","slide":26,"text":""}
+{"kind":"slide","id":"sl/f2damf","slide":27,"title":"下一步","textShapes":3}
+{"kind":"textbox","id":"sh/e1472pg7","slide":27,"text":"下一步","textPreview":"下一步","textChars":3,"textLines":1,"bbox":[56,62,900,32]}
+{"kind":"textbox","id":"sh/14f6x4zy","slide":27,"text":"你不必一次读懂全部细节","textPreview":"你不必一次读懂全部细节","textChars":11,"textLines":1,"bbox":[56,212,1080,150]}
+{"kind":"textbox","id":"sh/03mp4zyd","slide":27,"text":"先看懂对象的角色与调用顺序，再深入张量、梯度和框架 API。","textPreview":"先看懂对象的角色与调用顺序，再深入张量、梯度和框架 API。","textChars":30,"textLines":1,"bbox":[56,390,1000,72]}
+{"kind":"shape","id":"sh/n6xozuh4","slide":27,"bbox":[1170,640,110,80]}
+{"kind":"notes","id":"nt/f2damf","slide":27,"text":""}

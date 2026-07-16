@@ -1,0 +1,2 @@
+{"timestamp": "2026-07-16T01:41:14.956040+00:00", "role": "user", "content": "运行 Gmail Eval", "source": "local", "run_id": "eebd39b53e1a46bc94ed7a5f12e86d74"}
+{"timestamp": "2026-07-16T01:41:14.960103+00:00", "role": "assistant", "content": "Gmail Eval 完成：通过 1，失败 0，安全阻断 0。", "agent": "eval", "status": "completed", "run_id": "eebd39b53e1a46bc94ed7a5f12e86d74"}

@@ -1,0 +1,24 @@
+{
+  "id": "222ed4dc3c5e4a0fa8fd1d526335297e",
+  "kind": "gmail_skill",
+  "state": "eval_rejected",
+  "artifacts": [
+    "skills/gmail/candidates/a-SKILL.md"
+  ],
+  "eval_report": [
+    "eval/report.json"
+  ],
+  "confirmation_id": null,
+  "created_at": "2026-07-16T01:38:22.536352+00:00",
+  "updated_at": "2026-07-16T01:38:22.537361+00:00",
+  "events": [
+    {
+      "state": "candidate_created",
+      "timestamp": "2026-07-16T01:38:22.536352+00:00"
+    },
+    {
+      "state": "eval_rejected",
+      "timestamp": "2026-07-16T01:38:22.537361+00:00"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"timestamp": "2026-07-16T01:38:22.444083+00:00", "run_id": "8896efaebc774a89826d03f1746180f3", "session_id": "s-1", "agent": "gmail", "event_type": "started", "summary": "handle_message", "data": {}}
+{"timestamp": "2026-07-16T01:38:22.446141+00:00", "run_id": "8896efaebc774a89826d03f1746180f3", "session_id": "s-1", "agent": "gmail", "event_type": "completed", "summary": "completed", "data": {}}

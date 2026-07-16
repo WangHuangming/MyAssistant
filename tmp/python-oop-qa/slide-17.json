@@ -1,0 +1,640 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/i764s8",
+    "id": "i764s8",
+    "slide": 17,
+    "layoutId": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xwbexo36",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        92
+      ],
+      "geometry": "rect",
+      "fillColor": "#4285F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/atkfm9kf",
+      "id": "2",
+      "bbox": [
+        52,
+        17,
+        1120,
+        58
+      ],
+      "geometry": "rect",
+      "text": "把对象串起来",
+      "textPreview": "把对象串起来",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "把对象串起来"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "把对象串起来",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "把对象串起来",
+              "fontSize": 30,
+              "color": "#FFFFFF"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/butwvel0",
+      "id": "3",
+      "bbox": [
+        52,
+        674,
+        900,
+        24
+      ],
+      "geometry": "rect",
+      "text": "第 2 节",
+      "textPreview": "第 2 节",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "+mn-lt",
+        "color": "#5F6368",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第 2 节"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第 2 节",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "color": "#5F6368",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第 2 节",
+              "fontSize": 12,
+              "color": "#5F6368",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzmxsj2h",
+      "id": "4",
+      "bbox": [
+        58,
+        126,
+        760,
+        486
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F8F9FA",
+      "lineColor": "#DADCE0",
+      "lineWidth": 1
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5kvy1o32",
+      "id": "5",
+      "bbox": [
+        86,
+        150,
+        706,
+        438
+      ],
+      "geometry": "rect",
+      "text": "dataset = TinyDataset([2, 4, 6])\nmodel = TinyModel(0.5)\n\nx = dataset.get(1)\ny = model.forward(x)\n\nprint(x)  # 4\nprint(y)  # 2.0",
+      "textPreview": "dataset = TinyDataset([2, 4, 6]) | model = TinyModel(0.5) |  | x = dataset.get(1) | y = model.forward(x) |  | print(x)  # 4 | print(y)  #...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 8,
+        "lines": [
+          {
+            "index": 1,
+            "text": "dataset = TinyDataset([2, 4, 6])"
+          },
+          {
+            "index": 2,
+            "text": "model = TinyModel(0.5)"
+          },
+          {
+            "index": 3,
+            "text": ""
+          },
+          {
+            "index": 4,
+            "text": "x = dataset.get(1)"
+          },
+          {
+            "index": 5,
+            "text": "y = model.forward(x)"
+          },
+          {
+            "index": 6,
+            "text": ""
+          },
+          {
+            "index": 7,
+            "text": "print(x)  # 4"
+          },
+          {
+            "index": 8,
+            "text": "print(y)  # 2.0"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "dataset = TinyDataset([2, 4, 6])",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "dataset = TinyDataset([2, 4, 6])",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "model = TinyModel(0.5)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "model = TinyModel(0.5)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "x = dataset.get(1)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "x = dataset.get(1)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "y = model.forward(x)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "y = model.forward(x)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 7,
+          "text": "print(x)  # 4",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "print(x)  # 4",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 8,
+          "text": "print(y)  # 2.0",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "print(y)  # 2.0",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ix4fq9kb",
+      "id": "6",
+      "bbox": [
+        858,
+        146,
+        330,
+        34
+      ],
+      "geometry": "rect",
+      "text": "第 1 步",
+      "textPreview": "第 1 步",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第 1 步"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第 1 步",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第 1 步",
+              "fontSize": 20,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jydgzelw",
+      "id": "7",
+      "bbox": [
+        858,
+        184,
+        330,
+        72
+      ],
+      "geometry": "rect",
+      "text": "dataset 提供 x",
+      "textPreview": "dataset 提供 x",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "dataset 提供 x"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "dataset 提供 x",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "dataset 提供 x",
+              "fontSize": 18,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/03ixgzmd",
+      "id": "8",
+      "bbox": [
+        858,
+        278,
+        330,
+        34
+      ],
+      "geometry": "rect",
+      "text": "第 2 步",
+      "textPreview": "第 2 步",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第 2 步"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第 2 步",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第 2 步",
+              "fontSize": 20,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/14rep43y",
+      "id": "9",
+      "bbox": [
+        858,
+        316,
+        330,
+        72
+      ],
+      "geometry": "rect",
+      "text": "model 把 x 变成 y",
+      "textPreview": "model 把 x 变成 y",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "model 把 x 变成 y"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "model 把 x 变成 y",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "model 把 x 变成 y",
+              "fontSize": 18,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

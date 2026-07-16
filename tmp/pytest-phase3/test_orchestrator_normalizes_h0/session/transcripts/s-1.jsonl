@@ -1,0 +1,2 @@
+{"timestamp": "2026-07-16T01:35:29.572419+00:00", "role": "user", "content": "搜索 parchment", "source": "local", "run_id": "b9ce7c5c336142e7a8f0e050545d9911"}
+{"timestamp": "2026-07-16T01:35:29.573996+00:00", "role": "assistant", "content": "Agent 执行失败，详细错误已记录在本地 trace。", "agent": "gmail", "status": "failed", "run_id": "b9ce7c5c336142e7a8f0e050545d9911"}

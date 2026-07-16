@@ -43,7 +43,24 @@ When Gmail control and the local assistant UI are stable, verify the bridge:
 
 1. Confirm Hermes/iLink gateway receives Weixin messages.
 2. Confirm Hermes uses the local model with sufficient runtime context.
-3. Configure Hermes to call the MyAssistant bridge, not direct Gmail tools.
-4. Send a direct message to the bot from Weixin.
-5. Confirm a read-only Gmail request works, such as `搜索 parchment 相关邮件`.
-6. Confirm a risky Gmail request returns a dry-run and requires explicit confirmation.
+3. Install the Hermes skill from `integrations/hermes/skills/myassistant/SKILL.md`.
+4. Configure Hermes to call the MyAssistant bridge, not direct Gmail tools.
+5. Send a direct message to the bot from Weixin.
+6. Confirm a read-only Gmail request works, such as `搜索 parchment 相关邮件`.
+7. Confirm a risky Gmail request returns a dry-run and requires explicit confirmation.
+
+## Local Bridge Command
+
+Hermes should call:
+
+```powershell
+$env:PYTHONPATH='F:\Projects\MyAssistant\src'
+F:\Projects\MyAssistant\.venv\Scripts\python.exe -m myassistant.cli bridge weixin --text "搜索 parchment 相关邮件"
+```
+
+For JSON output:
+
+```powershell
+$env:PYTHONPATH='F:\Projects\MyAssistant\src'
+F:\Projects\MyAssistant\.venv\Scripts\python.exe -m myassistant.cli bridge weixin --text "搜索 parchment 相关邮件" --json
+```

@@ -1,0 +1,801 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/mymkd1",
+    "id": "mymkd1",
+    "slide": 23,
+    "layoutId": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t0jm5sza",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        92
+      ],
+      "geometry": "rect",
+      "fillColor": "#4285F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6ds3adgj",
+      "id": "2",
+      "bbox": [
+        52,
+        17,
+        1120,
+        58
+      ],
+      "geometry": "rect",
+      "text": "迷你训练循环：先看整体",
+      "textPreview": "迷你训练循环：先看整体",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "迷你训练循环：先看整体"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "迷你训练循环：先看整体",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "迷你训练循环：先看整体",
+              "fontSize": 30,
+              "color": "#FFFFFF"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ry143ih4",
+      "id": "3",
+      "bbox": [
+        52,
+        674,
+        900,
+        24
+      ],
+      "geometry": "rect",
+      "text": "第 3 节",
+      "textPreview": "第 3 节",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "+mn-lt",
+        "color": "#5F6368",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第 3 节"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第 3 节",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "color": "#5F6368",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第 3 节",
+              "fontSize": 12,
+              "color": "#5F6368",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4bql8nyd",
+      "id": "4",
+      "bbox": [
+        58,
+        126,
+        760,
+        486
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F8F9FA",
+      "lineColor": "#DADCE0",
+      "lineWidth": 1
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5czm18zy",
+      "id": "5",
+      "bbox": [
+        86,
+        150,
+        706,
+        438
+      ],
+      "geometry": "rect",
+      "text": "dataset = TinyDataset([2, 4, 6])\nmodel = TinyModel(0.5)\noptimizer = TinyOptimizer(model)\n\nfor i in range(3):\n    batch = dataset.get(i)\n    output = model.forward(batch)\n    loss = model.loss(output, batch)\n    optimizer.step(loss)",
+      "textPreview": "dataset = TinyDataset([2, 4, 6]) | model = TinyModel(0.5) | optimizer = TinyOptimizer(model) |  | for i in range(3): |     batch = datase...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 9,
+        "lines": [
+          {
+            "index": 1,
+            "text": "dataset = TinyDataset([2, 4, 6])"
+          },
+          {
+            "index": 2,
+            "text": "model = TinyModel(0.5)"
+          },
+          {
+            "index": 3,
+            "text": "optimizer = TinyOptimizer(model)"
+          },
+          {
+            "index": 4,
+            "text": ""
+          },
+          {
+            "index": 5,
+            "text": "for i in range(3):"
+          },
+          {
+            "index": 6,
+            "text": "    batch = dataset.get(i)"
+          },
+          {
+            "index": 7,
+            "text": "    output = model.forward(batch)"
+          },
+          {
+            "index": 8,
+            "text": "    loss = model.loss(output, batch)"
+          },
+          {
+            "index": 9,
+            "text": "    optimizer.step(loss)"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "dataset = TinyDataset([2, 4, 6])",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "dataset = TinyDataset([2, 4, 6])",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "model = TinyModel(0.5)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "model = TinyModel(0.5)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "optimizer = TinyOptimizer(model)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "optimizer = TinyOptimizer(model)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "for i in range(3):",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "for i in range(3):",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "    batch = dataset.get(i)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    batch = dataset.get(i)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 7,
+          "text": "    output = model.forward(batch)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    output = model.forward(batch)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 8,
+          "text": "    loss = model.loss(output, batch)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    loss = model.loss(output, batch)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 9,
+          "text": "    optimizer.step(loss)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    optimizer.step(loss)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9836d0n",
+      "id": "6",
+      "bbox": [
+        858,
+        146,
+        330,
+        34
+      ],
+      "geometry": "rect",
+      "text": "创建对象",
+      "textPreview": "创建对象",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "创建对象"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "创建对象",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "创建对象",
+              "fontSize": 20,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jah4zih8",
+      "id": "7",
+      "bbox": [
+        858,
+        184,
+        330,
+        72
+      ],
+      "geometry": "rect",
+      "text": "dataset / model / optimizer",
+      "textPreview": "dataset / model / optimizer",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "dataset / model / optimizer"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "dataset / model / optimizer",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "dataset / model / optimizer",
+              "fontSize": 18,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7ql43ih",
+      "id": "8",
+      "bbox": [
+        858,
+        278,
+        330,
+        34
+      ],
+      "geometry": "rect",
+      "text": "循环",
+      "textPreview": "循环",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "循环"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "循环",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "循环",
+              "fontSize": 20,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h8zmx8z2",
+      "id": "9",
+      "bbox": [
+        858,
+        316,
+        330,
+        72
+      ],
+      "geometry": "rect",
+      "text": "重复读取、计算、更新",
+      "textPreview": "重复读取、计算、更新",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "重复读取、计算、更新"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "重复读取、计算、更新",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "重复读取、计算、更新",
+              "fontSize": 18,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfydove",
+      "id": "10",
+      "bbox": [
+        858,
+        410,
+        330,
+        34
+      ],
+      "geometry": "rect",
+      "text": "数据流",
+      "textPreview": "数据流",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "数据流"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "数据流",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "数据流",
+              "fontSize": 20,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gb6h4jut",
+      "id": "11",
+      "bbox": [
+        858,
+        448,
+        330,
+        72
+      ],
+      "geometry": "rect",
+      "text": "batch → output → loss",
+      "textPreview": "batch → output → loss",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "batch → output → loss"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "batch → output → loss",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "batch → output → loss",
+              "fontSize": 18,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

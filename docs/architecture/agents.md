@@ -4,27 +4,27 @@
 
 The system supports multiple agent roles, but not all roles run during every request.
 
-Entry adapters such as Web UI, CLI, voice, and Hermes/iLink are not agents in this topology. They are communication surfaces that call the Personal Assistant.
+Entry adapters such as Web UI, CLI, voice, and Hermes/iLink are not agents in this topology. They are communication surfaces that call the Orchestrator.
 
 ```text
 Entry Adapters
    Web UI / CLI / voice / Hermes-iLink Weixin bot
-   Pass requests into the Personal Assistant.
+   Normalize requests for the Orchestrator.
 
 1. Subagent
    Scoped helper for one task.
 
 2. Coordinator / Workers
-   Personal Assistant orchestrates workers for research, implementation, verification, or maintenance.
+   Orchestrator dispatches domain and maintenance Handlers.
 
 3. Team / Swarm
    Persistent team with mailbox, task list, and named members.
    Deferred until long-running autonomous background work is needed.
 ```
 
-## Personal Assistant
+## Orchestrator
 
-The Personal Assistant owns daily execution:
+The Orchestrator owns daily execution:
 
 - User chat.
 - Skill routing.
@@ -36,11 +36,21 @@ The Personal Assistant owns daily execution:
 
 It is the only agent allowed to perform user-facing business actions.
 
-Hermes/iLink may receive the user's Weixin message, but it must forward Gmail, memory, SkillOpt, and other business requests into the Personal Assistant instead of acting as an independent business agent.
+Hermes/iLink may receive the user's Weixin message, but it must forward Gmail, Memory, SkillOpt, and other business requests into the Orchestrator instead of acting as an independent business agent.
 
-## Domain Agents
+Current shared runtime types:
 
-Domain agents may exist for Gmail, Weixin, files, or voice, but they must stay behind the Personal Assistant.
+```text
+Request -> Intent -> Handler -> Result
+             |          |
+          Registry    Context
+```
+
+Every `Request` has a `run_id`. `Registry` stores action and permission metadata. `Handler.run()` is the common lifecycle wrapper; each implementation supplies only `_run()`.
+
+## Domain Handlers
+
+Domain handlers may exist for Gmail, Weixin, files, or voice, but they stay behind the Orchestrator.
 
 Rule:
 
@@ -53,15 +63,15 @@ Domain agents should not gain broad filesystem or account authority.
 Current domain split:
 
 ```text
-Gmail Agent / Gmail Skill
+Gmail / Gmail Skill
   -> search, read, summarize, draft, send, label, archive, mark read, cleanup
 
-Weixin Agent / Weixin Skill
+Weixin / Weixin Skill
   -> bot-specific response constraints and future Weixin workflows
   -> no OCR/window-control ownership in the current phase
 ```
 
-## AutoDream-like Memory Agent
+## Memory
 
 Runs periodically or on demand.
 
@@ -75,7 +85,7 @@ Purpose:
 
 The Memory Agent must not modify skills.
 
-## SkillOpt Agent
+## SkillOpt
 
 Optimizes `SKILL.md` files from:
 
@@ -98,14 +108,14 @@ It checks:
 - Forbidden content.
 - Token budget.
 
-## Git Agent
+## Git
 
-Manages accepted changes:
+Current implementation manages accepted changes:
 
 - Shows diffs.
 - Commits whitelisted paths.
 - Records eval results in commit messages.
-- Tags skill or architecture versions.
-- Pushes only after explicit user approval.
+- Requires an Eval-accepted Workflow and matching confirmation ID for commit.
+- Defers tags, push, rollback, and branch management.
 
 Private data must not be committed by default.

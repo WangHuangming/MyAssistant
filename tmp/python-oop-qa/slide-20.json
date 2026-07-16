@@ -1,0 +1,624 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/190uk1",
+    "id": "190uk1",
+    "slide": 20,
+    "layoutId": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dsn6pof6",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        92
+      ],
+      "geometry": "rect",
+      "fillColor": "#4285F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpc7utgv",
+      "id": "2",
+      "bbox": [
+        52,
+        17,
+        1120,
+        58
+      ],
+      "geometry": "rect",
+      "text": "继承：在已有模板上继续扩展",
+      "textPreview": "继承：在已有模板上继续扩展",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "继承：在已有模板上继续扩展"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "继承：在已有模板上继续扩展",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "继承：在已有模板上继续扩展",
+              "fontSize": 30,
+              "color": "#FFFFFF"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rq5onex0",
+      "id": "3",
+      "bbox": [
+        52,
+        674,
+        900,
+        24
+      ],
+      "geometry": "rect",
+      "text": "PYTHON OOP",
+      "textPreview": "PYTHON OOP",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "+mn-lt",
+        "color": "#5F6368",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "PYTHON OOP"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PYTHON OOP",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "color": "#5F6368",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "PYTHON OOP",
+              "fontSize": 12,
+              "color": "#5F6368",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nu5sjyp",
+      "id": "4",
+      "bbox": [
+        62,
+        128,
+        530,
+        40
+      ],
+      "geometry": "rect",
+      "text": "class BaseModel:\n    def train(self):\n        print(\"进入训练模式\")",
+      "textPreview": "class BaseModel: |     def train(self): |         print(\"进入训练模式\")",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "class BaseModel:"
+          },
+          {
+            "index": 2,
+            "text": "    def train(self):"
+          },
+          {
+            "index": 3,
+            "text": "        print(\"进入训练模式\")"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "class BaseModel:",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "class BaseModel:",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "    def train(self):",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    def train(self):",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "        print(\"进入训练模式\")",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "        print(\"进入训练模式\")",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/po36lofa",
+      "id": "5",
+      "bbox": [
+        688,
+        128,
+        530,
+        40
+      ],
+      "geometry": "rect",
+      "text": "class TinyModel(BaseModel):\n    def forward(self, x):\n        return x * 0.5\n\nmodel = TinyModel()\nmodel.train()",
+      "textPreview": "class TinyModel(BaseModel): |     def forward(self, x): |         return x * 0.5 |  | model = TinyModel() | model.train()",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 6,
+        "lines": [
+          {
+            "index": 1,
+            "text": "class TinyModel(BaseModel):"
+          },
+          {
+            "index": 2,
+            "text": "    def forward(self, x):"
+          },
+          {
+            "index": 3,
+            "text": "        return x * 0.5"
+          },
+          {
+            "index": 4,
+            "text": ""
+          },
+          {
+            "index": 5,
+            "text": "model = TinyModel()"
+          },
+          {
+            "index": 6,
+            "text": "model.train()"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "class TinyModel(BaseModel):",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "class TinyModel(BaseModel):",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "    def forward(self, x):",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    def forward(self, x):",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "        return x * 0.5",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "        return x * 0.5",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "model = TinyModel()",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "model = TinyModel()",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "model.train()",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "model.train()",
+              "fontSize": 22,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2lcnq9gj",
+      "id": "6",
+      "bbox": [
+        62,
+        180,
+        530,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F1F3F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3mlojex4",
+      "id": "7",
+      "bbox": [
+        688,
+        180,
+        530,
+        430
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F1F3F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jyp43yt",
+      "id": "8",
+      "bbox": [
+        90,
+        205,
+        474,
+        380
+      ],
+      "geometry": "rect",
+      "text": "子类获得基类能力",
+      "textPreview": "子类获得基类能力",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "子类获得基类能力"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "子类获得基类能力",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "子类获得基类能力",
+              "fontSize": 20,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9k76x8fe",
+      "id": "9",
+      "bbox": [
+        716,
+        205,
+        474,
+        380
+      ],
+      "geometry": "rect",
+      "text": "第 3 节",
+      "textPreview": "第 3 节",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第 3 节"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第 3 节",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第 3 节",
+              "fontSize": 20,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

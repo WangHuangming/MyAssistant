@@ -10,7 +10,10 @@ src/myassistant/gmail_actions.py
 src/myassistant/local_llm.py
 src/myassistant/web_app.py
 src/myassistant/weixin_bot.py
+src/myassistant/git_agent.py
 ```
+
+`Registry` records each Handler's allowed actions, destructive actions, concurrency-safe actions, and confirmation requirements. `Handler.run()` validates the selected Agent and action before domain code runs.
 
 ## Tool Contract
 
@@ -74,6 +77,9 @@ Skills, memory, evals, and settings are control-plane assets.
 - Git Agent commits only whitelisted paths.
 - Background agents receive the smallest tool set required for the task.
 - Tools that write files must validate paths.
+- SkillOpt candidates must pass Eval Gate before Git confirmation can be created.
+- Git commit requires an Eval-accepted Workflow and a matching confirmation ID.
+- Workflow artifact paths are immutable and are checked before staging and commit.
 
 ## Entry Adapter Permissions
 

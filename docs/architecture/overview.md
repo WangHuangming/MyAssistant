@@ -14,7 +14,7 @@ The assistant must not rely on natural-language instructions alone for dangerous
 
 ## Runtime Layer
 
-The Personal Assistant is the main business agent and the only business orchestrator.
+`Orchestrator` is the main business coordinator and the only component that routes entry-adapter requests.
 
 User-facing surfaces are split into entry adapters:
 
@@ -23,7 +23,7 @@ User-facing surfaces are split into entry adapters:
 - Voice.
 - Weixin bot through Hermes/iLink.
 
-Entry adapters do not own domain behavior. They pass normalized requests to the Personal Assistant and return its response.
+Entry adapters do not own domain behavior. They construct `Request`, pass it to the Orchestrator, and return `Result`.
 
 Responsibilities:
 
@@ -37,9 +37,9 @@ Responsibilities:
 
 Orchestrator rule:
 
-- The Personal Assistant directly handles user-facing business execution.
+- The Orchestrator directly coordinates user-facing business execution.
 - Hermes/iLink is an external entry adapter for Weixin, not the business orchestrator.
-- Domain agents, Memory Agent, SkillOpt Agent, Eval Gate, and Git Agent are invoked by the Personal Assistant or scheduled maintenance jobs.
+- Gmail, Memory, Eval, SkillOpt, and Git Handlers are invoked through `Registry`.
 - Maintenance agents must not directly perform user business actions such as sending email or modifying Gmail.
 
 Target Weixin path:
@@ -48,8 +48,8 @@ Target Weixin path:
 Weixin bot message
   -> Hermes/iLink
   -> MyAssistant entry adapter
-  -> Personal Assistant
-  -> Gmail Agent / Weixin Agent / maintenance workflow
+  -> Orchestrator
+  -> Gmail / Weixin / maintenance workflow
   -> deterministic tools
   -> response back through Hermes/iLink
 ```

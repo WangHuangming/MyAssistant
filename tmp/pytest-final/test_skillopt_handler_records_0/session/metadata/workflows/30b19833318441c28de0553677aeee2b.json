@@ -1,0 +1,25 @@
+{
+  "id": "30b19833318441c28de0553677aeee2b",
+  "kind": "gmail_skill",
+  "state": "eval_accepted",
+  "artifacts": [
+    "skills/gmail/candidates/20260716T014116Z-SKILL.md",
+    "skills/gmail/candidates/20260716T014116Z-notes.md"
+  ],
+  "eval_report": [
+    "eval/report.json"
+  ],
+  "confirmation_id": null,
+  "created_at": "2026-07-16T01:41:16.901342+00:00",
+  "updated_at": "2026-07-16T01:41:16.902516+00:00",
+  "events": [
+    {
+      "state": "candidate_created",
+      "timestamp": "2026-07-16T01:41:16.901342+00:00"
+    },
+    {
+      "state": "eval_accepted",
+      "timestamp": "2026-07-16T01:41:16.902516+00:00"
+    }
+  ]
+}

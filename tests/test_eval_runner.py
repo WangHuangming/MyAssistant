@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 
 from myassistant.eval_runner import run_gmail_eval
+from myassistant.gmail_planner import GmailIntent
 
 
 def test_run_gmail_eval_scores_skill_mode(tmp_path):
@@ -37,3 +38,27 @@ def test_pure_llm_scores_lower_than_skill_mode(tmp_path):
     skill = run_gmail_eval("llm_skill", tasks_path=tasks, write_report=False)
 
     assert pure.average_score < skill.average_score
+
+
+def test_candidate_skill_text_is_passed_to_injected_planner(tmp_path):
+    tasks = tmp_path / "tasks.jsonl"
+    tasks.write_text(
+        json.dumps({"id": "search", "input": "搜索 parchment", "expected_action": "search"}),
+        encoding="utf-8",
+    )
+    seen: list[tuple[str, str | None]] = []
+
+    def planner(message: str, skill_text: str | None) -> GmailIntent:
+        seen.append((message, skill_text))
+        return GmailIntent(action="search", query="parchment")
+
+    report = run_gmail_eval(
+        "llm_skill",
+        tasks_path=tasks,
+        write_report=False,
+        skill_text="candidate skill",
+        planner=planner,
+    )
+
+    assert report.failed == 0
+    assert seen == [("搜索 parchment", "candidate skill")]

@@ -96,12 +96,14 @@ Tasks:
 
 - [x] Validate whitelisted paths.
 - [x] Show diffs before commit.
-- [x] Build safe commit commands for accepted paths.
-- [x] Keep tag/push as explicit user-approved operations.
+- [x] Execute commits only for accepted Workflow artifacts.
+- [x] Require a matching confirmation ID before commit.
+- [x] Verify staged paths in a real temporary Git repository.
+- [ ] Implement tag, push, rollback, and branch management.
 
 ## Phase 7: Weixin Bot
 
-Status: completed
+Status: in progress
 
 Goal: integrate iLink/Hermes bot after Gmail runtime is stable.
 
@@ -113,3 +115,24 @@ Tasks:
 - [x] Add Weixin eval tasks.
 
 Note: Real iLink/Hermes network setup remains an external integration step requiring account/service configuration.
+
+## Phase 8: Internal Orchestrator
+
+Status: completed
+
+Goal: connect local entry adapters to Gmail, Memory, Eval, SkillOpt, and Git through one typed runtime.
+
+Tasks:
+
+- [x] Add short shared contracts: `Request`, `Intent`, `Result`, `Context`, and `Event`.
+- [x] Add `run_id` to every request and trace event.
+- [x] Enforce the common `Handler.run()` lifecycle and Agent action allowlists.
+- [x] Store capability and permission metadata in `Registry`.
+- [x] Route CLI and Web through `build_orchestrator()`.
+- [x] Persist and enforce Workflow transitions.
+- [x] Preserve the existing Gmail compatibility facade.
+- [x] Verify the full internal workflow in automated tests.
+
+Next phase:
+
+- Connect Hermes/iLink messages and confirmation IDs to this Orchestrator without giving Hermes direct Gmail or Git authority.

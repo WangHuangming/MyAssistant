@@ -5,6 +5,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
+from .orchestration import Agent, Context, Handler, Intent, Request, Result
 from .skill_loader import project_root
 
 
@@ -31,6 +32,29 @@ class MemoryConsolidationResult:
     rejected: int
     lessons_path: Path
     index_path: Path
+
+
+class Memory(Handler):
+    agent = Agent.MEMORY
+
+    def _run(self, intent: Intent, request: Request, context: Context) -> Result:
+        consolidation = consolidate_memory(context.root)
+        return Result.completed(
+            self.agent,
+            (
+                f"记忆整理完成：候选 {consolidation.candidates} 条，"
+                f"接受 {consolidation.accepted} 条，拒绝 {consolidation.rejected} 条。"
+            ),
+            artifacts=(
+                consolidation.lessons_path.relative_to(context.root).as_posix(),
+                consolidation.index_path.relative_to(context.root).as_posix(),
+            ),
+            data={
+                "candidates": consolidation.candidates,
+                "accepted": consolidation.accepted,
+                "rejected": consolidation.rejected,
+            },
+        )
 
 
 def extract_memory_candidates(summary_text: str, source: str = "trace-summary") -> list[MemoryCandidate]:

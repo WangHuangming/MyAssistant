@@ -18,9 +18,12 @@ Entry Adapters
   -> normalize external messages into Personal Assistant requests
   -> do not own business logic or long-term memory
 
-Personal Assistant
+Orchestrator
   -> business orchestration and daily execution
   -> the only system component that routes business requests
+
+Registry
+  -> Handler instances plus action, risk, concurrency, and confirmation metadata
 
 Domain Skills
   -> Gmail, Weixin, voice, files
@@ -31,16 +34,16 @@ Tool Runtime
 Memory System
   -> MEMORY.md index, session notes, long-term project/user memory
 
-AutoDream-like Memory Agent
+Memory
   -> periodic trace and memory consolidation
 
-SkillOpt Agent
+SkillOpt
   -> periodic SKILL.md optimization from traces, memory, and eval failures
 
 Eval Gate
   -> accepts or rejects candidate skills before deployment
 
-Git Agent
+Git
   -> version management, changelog, rollback, and release tagging
 ```
 
@@ -95,6 +98,7 @@ session/
 ## Current Runtime
 
 - Web UI: `python -m myassistant.cli web --port 8765`
+- Unified CLI: `python -m myassistant.cli assistant run --text "查看项目 git 状态" --json`
 - Gmail CLI: `python -m myassistant.cli gmail ...`
 - Local LLM endpoint: `http://localhost:11434/v1`
 - Current local model for MyAssistant: configured by `.env`
@@ -104,6 +108,9 @@ session/
 
 Implemented:
 
+- Typed `Request`, `Intent`, `Result`, `Context`, `Event`, and `Registry` contracts.
+- One Orchestrator route for local CLI and Web requests.
+- Per-request `run_id`, session transcript, sidechain, and trace correlation.
 - Gmail OAuth.
 - Gmail read/list/search.
 - Gmail draft and send.
@@ -112,6 +119,10 @@ Implemented:
 - Local Web UI.
 - Local LLM endpoint check.
 - Local LLM intent parsing for Gmail.
+- Memory and SkillOpt handlers.
+- Candidate-aware Eval Gate.
+- Persisted Workflow state transitions.
+- Git status/diff and confirmed commit for accepted Workflow artifacts.
 
 Verified:
 
@@ -120,13 +131,12 @@ Verified:
 - Gmail label application with `gmail.modify`.
 - Web UI status endpoint.
 - Web API handling `搜索 parchment`.
-- Unit test suite passing.
+- Internal Gmail -> SkillOpt -> Eval -> Git workflow in a temporary repository.
+- Unit and integration test suite passing.
 
 Deferred:
 
-- Eval Gate implementation.
-- Trace persistence.
-- AutoDream-like Memory Agent.
-- SkillOpt Agent.
-- Git Agent.
-- Hermes/iLink to MyAssistant bridge hardening.
+- Generic local-LLM planning for all Orchestrator domains; deterministic allowlisted routing is current.
+- Git tag, push, rollback, and branch management.
+- Background scheduling for Memory and SkillOpt.
+- Hermes/iLink to Orchestrator bridge hardening and confirmation-ID round trips.

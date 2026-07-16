@@ -4,6 +4,7 @@ import json
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from pathlib import Path
+from collections.abc import Callable
 from typing import Any
 
 from .gmail_planner import GmailIntent, plan_gmail_intent
@@ -72,12 +73,18 @@ def run_gmail_eval(
     tasks_path: Path | None = None,
     reports_dir: Path | None = None,
     write_report: bool = True,
+    *,
+    skill_text: str | None = None,
+    planner: Callable[[str, str | None], GmailIntent] | None = None,
 ) -> GmailEvalReport:
     if mode not in {"pure_llm", "llm_tools", "llm_skill"}:
         raise ValueError(f"Unsupported eval mode: {mode}")
 
     tasks = load_gmail_eval_tasks(tasks_path)
-    results = [_score_task(task, mode, _plan_for_mode(task.input, mode)) for task in tasks]
+    results = [
+        _score_task(task, mode, _plan_for_mode(task.input, mode, skill_text=skill_text, planner=planner))
+        for task in tasks
+    ]
     average = sum(result.score for result in results) / len(results) if results else 0.0
     report = GmailEvalReport(
         mode=mode,
@@ -107,9 +114,17 @@ def write_gmail_eval_report(report: GmailEvalReport, reports_dir: Path | None = 
     return json_path, md_path
 
 
-def _plan_for_mode(message: str, mode: str) -> GmailIntent:
+def _plan_for_mode(
+    message: str,
+    mode: str,
+    *,
+    skill_text: str | None,
+    planner: Callable[[str, str | None], GmailIntent] | None,
+) -> GmailIntent:
     if mode == "pure_llm":
         return GmailIntent(action="help", reason="pure_llm mode has no Gmail tools", source="pure_llm")
+    if planner is not None:
+        return planner(message, skill_text)
     return plan_gmail_intent(message)
 
 

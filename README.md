@@ -1,13 +1,13 @@
 # MyAssistant
 
-Local personal assistant project. Gmail read/write is verified, Gmail management tools are being added, and Weixin is scoped to a future iLink bot entry.
+Local personal assistant with one Orchestrator for Gmail and maintenance workflows. Gmail read/write is verified; Memory, Eval, SkillOpt, and confirmed Git commits are connected behind the Orchestrator.
 
 ## Current Milestone
 
-1. Gmail client, CLI, and tool layer.
-2. Local web chat/admin UI.
-3. Local LLM intent parsing through an OpenAI-compatible endpoint.
-4. Future Weixin iLink bot integration.
+1. Typed Orchestrator, Registry, Handler lifecycle, traces, and sessions.
+2. Gmail, Memory, Eval, SkillOpt, and Git workflows.
+3. Local CLI and web chat through the same application factory.
+4. Next: Hermes/iLink as an entry adapter to this runtime.
 
 ## Architecture
 
@@ -43,6 +43,7 @@ memory/feedback/
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+pip install -e .
 ```
 
 Copy `.env.example` to `.env` and update the paths if needed.
@@ -62,6 +63,35 @@ python -m myassistant.cli gmail send --to someone@example.com --subject "Hello" 
 
 Sending mail requires `--yes` unless `ASSISTANT_REQUIRE_CONFIRMATION=false`. Gmail management commands default to dry-run and require `--execute` to modify mail.
 
+## Assistant Commands
+
+```powershell
+python -m myassistant.cli assistant run --text "搜索 parchment" --session-id local-1 --json
+python -m myassistant.cli assistant run --text "整理项目记忆" --session-id local-2 --json
+python -m myassistant.cli assistant run --text "运行 Gmail Eval" --session-id local-3 --json
+python -m myassistant.cli assistant run --text "查看项目 git 状态" --session-id local-4 --json
+```
+
+SkillOpt returns a `workflow_id`. Git commit is a two-request operation:
+
+```powershell
+python -m myassistant.cli assistant run --text "提交 workflow WORKFLOW_ID" --json
+python -m myassistant.cli assistant run --text "确认提交 workflow WORKFLOW_ID" --confirm CONFIRMATION_ID --json
+```
+
+Only artifacts fixed in an Eval-accepted Workflow can be committed. Git tag, push, rollback, and branch operations are not implemented.
+
+## Weixin/Hermes Bridge
+
+Hermes/iLink should act as an entry adapter and call MyAssistant:
+
+```powershell
+$env:PYTHONPATH='src'
+.\.venv\Scripts\python.exe -m myassistant.cli bridge weixin --text "搜索 parchment 相关邮件"
+```
+
+The bridge routes messages through the Personal Assistant and Gmail skill. Risky Gmail actions still dry-run first and require explicit confirmation.
+
 ## Web UI
 
 ```powershell
@@ -75,14 +105,14 @@ Open:
 http://127.0.0.1:8765
 ```
 
-The UI supports chat-style Gmail commands and status checks. It uses a local OpenAI-compatible model endpoint configured by:
+The UI supports the same allowlisted Orchestrator commands as the local CLI. Its status panel checks the local OpenAI-compatible model endpoint configured by:
 
 ```text
 LOCAL_LLM_BASE_URL=http://localhost:11434/v1
 LOCAL_LLM_MODEL=qwen3.5:9b
 ```
 
-This machine already has Ollama and `qwen3.5:9b` installed.
+Generic local-LLM planning across all domains is not connected yet; current Orchestrator routing is deterministic and allowlisted. Gmail's existing LLM parser remains available to compatibility callers.
 
 ## Eval
 
@@ -102,7 +132,7 @@ eval/gmail/reports/
 
 ## Maintenance Agents
 
-Implemented local maintenance modules:
+Implemented and Orchestrator-connected maintenance modules:
 
 ```text
 myassistant.trace_store
@@ -113,7 +143,7 @@ myassistant.git_agent
 myassistant.weixin_bot
 ```
 
-They are conservative local building blocks. SkillOpt writes candidate skills only; Git Agent validates paths and builds safe commit commands but does not push.
+SkillOpt writes candidate skills only. Eval Gate decides whether a candidate can advance. Git performs a local commit only after Workflow acceptance and a matching confirmation ID; it does not push.
 
 ## Gmail OAuth Checkpoint
 

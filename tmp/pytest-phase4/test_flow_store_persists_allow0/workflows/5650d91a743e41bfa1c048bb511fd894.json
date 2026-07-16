@@ -1,0 +1,32 @@
+{
+  "id": "5650d91a743e41bfa1c048bb511fd894",
+  "kind": "gmail_skill",
+  "state": "committed",
+  "artifacts": [
+    "skills/gmail/candidates/a-SKILL.md"
+  ],
+  "eval_report": [
+    "eval/report.json"
+  ],
+  "confirmation_id": "confirm-1",
+  "created_at": "2026-07-16T01:38:22.510900+00:00",
+  "updated_at": "2026-07-16T01:38:22.514382+00:00",
+  "events": [
+    {
+      "state": "candidate_created",
+      "timestamp": "2026-07-16T01:38:22.510900+00:00"
+    },
+    {
+      "state": "eval_accepted",
+      "timestamp": "2026-07-16T01:38:22.511992+00:00"
+    },
+    {
+      "state": "awaiting_confirmation",
+      "timestamp": "2026-07-16T01:38:22.513318+00:00"
+    },
+    {
+      "state": "committed",
+      "timestamp": "2026-07-16T01:38:22.514382+00:00"
+    }
+  ]
+}

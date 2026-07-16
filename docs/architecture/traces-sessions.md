@@ -18,6 +18,8 @@ traces/
 
 Trace records should include:
 
+- `run_id` and `session_id`.
+- Agent and event type.
 - User request.
 - Skill version.
 - LLM intent JSON.
@@ -52,6 +54,20 @@ Rules:
 - Keep UI progress events out of semantic transcripts unless they affect task recovery.
 - Subagent transcripts are sidechains and should not be mixed into the main transcript.
 - Resume should reconstruct working memory from transcript plus metadata.
+- User, sidechain, and trace records for one execution share the same `run_id`.
+
+Workflow approvals are stored separately under:
+
+```text
+session/metadata/workflows/<workflow-id>.json
+```
+
+The allowed transitions are enforced in code:
+
+```text
+candidate_created -> eval_accepted -> awaiting_confirmation -> committed
+candidate_created -> eval_rejected
+```
 
 ## Session Memory
 

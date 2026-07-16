@@ -1,5 +1,23 @@
 # Implementation Plan
 
+## Current Internal Orchestration
+
+Status: completed.
+
+The local CLI and Web UI now call one `Orchestrator`. Gmail, Memory, Eval, SkillOpt, and Git implement the shared Handler lifecycle and are registered with capability metadata. Requests, results, sessions, sidechains, and trace events are correlated by `run_id`.
+
+The maintenance path is enforced as:
+
+```text
+SkillOpt candidate
+  -> Eval Gate
+  -> eval_accepted Workflow
+  -> Git confirmation ID
+  -> confirmed local commit
+```
+
+Not implemented in this phase: Git tag/push/rollback, generic local-LLM routing across all domains, background scheduling, and Hermes confirmation-ID round trips.
+
 ## Phase 1: Gmail Skill Runtime
 
 Status: completed.

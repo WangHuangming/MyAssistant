@@ -4,15 +4,17 @@ import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
 
-from .agent import handle_user_message
+from .application import build_orchestrator
 from .config import AppConfig
 from .gmail import GmailAuthError, GmailClient, build_gmail_service
 from .local_llm import check_local_llm
-from .local_llm import parse_gmail_intent
+from .orchestration import Request
 from .skill_loader import load_domain_skill
 
 
 def run_web_app(config: AppConfig, host: str = "127.0.0.1", port: int = 8765) -> None:
+    orchestrator = build_orchestrator(gmail_factory=lambda: _build_gmail_client(config))
+
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self) -> None:
             if self.path == "/" or self.path.startswith("/?"):
@@ -29,13 +31,7 @@ def run_web_app(config: AppConfig, host: str = "127.0.0.1", port: int = 8765) ->
                 return
             try:
                 payload = json.loads(self.rfile.read(int(self.headers.get("Content-Length", "0"))))
-                message = str(payload.get("message", ""))
-                gmail = _build_gmail_client(config)
-                skill = load_domain_skill("gmail")
-                skill_text = skill.content if skill else None
-                intent = parse_gmail_intent(config.local_llm_base_url, config.local_llm_model, message, skill_text=skill_text)
-                response = handle_user_message(message, gmail, llm_intent=intent)
-                self._send_json({"ok": True, "text": response.text, "executed": response.executed})
+                self._send_json(handle_chat(payload, orchestrator))
             except GmailAuthError as exc:
                 self._send_json({"ok": False, "text": f"Gmail authorization error: {exc}"}, status=401)
             except Exception as exc:  # pragma: no cover - final HTTP safety net
@@ -63,6 +59,27 @@ def run_web_app(config: AppConfig, host: str = "127.0.0.1", port: int = 8765) ->
     server = ThreadingHTTPServer((host, port), Handler)
     print(f"MyAssistant web UI running at http://{host}:{port}")
     server.serve_forever()
+
+
+def handle_chat(payload: dict[str, Any], orchestrator: Any) -> dict[str, Any]:
+    result = orchestrator.handle(
+        Request(
+            text=str(payload.get("message") or ""),
+            session_id=str(payload.get("session_id") or "web-default"),
+            source="web",
+            confirmation_id=str(payload["confirmation_id"]) if payload.get("confirmation_id") else None,
+        )
+    )
+    return {
+        "ok": True,
+        "agent": result.agent.value,
+        "status": result.status.value,
+        "executed": result.executed,
+        "workflow_id": result.workflow_id,
+        "confirmation_id": result.confirmation_id,
+        "artifacts": list(result.artifacts),
+        "text": result.text,
+    }
 
 
 def _build_gmail_client(config: AppConfig) -> GmailClient:

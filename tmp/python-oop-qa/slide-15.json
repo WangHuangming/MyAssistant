@@ -1,0 +1,661 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/vpxvuk",
+    "id": "vpxvuk",
+    "slide": 15,
+    "layoutId": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "e1a9899f-e3a6-4549-a46f-13d015609bfd",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "9c517c26-8426-4d24-aee3-9c4171eaf7b1",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6twb6l07",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        92
+      ],
+      "geometry": "rect",
+      "fillColor": "#4285F4",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tw7u10jy",
+      "id": "2",
+      "bbox": [
+        52,
+        17,
+        1120,
+        58
+      ],
+      "geometry": "rect",
+      "text": "Model：接收输入并产生输出",
+      "textPreview": "Model：接收输入并产生输出",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Model：接收输入并产生输出"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Model：接收输入并产生输出",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Model：接收输入并产生输出",
+              "fontSize": 30,
+              "color": "#FFFFFF"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/svyd8vid",
+      "id": "3",
+      "bbox": [
+        52,
+        674,
+        900,
+        24
+      ],
+      "geometry": "rect",
+      "text": "第 2 节",
+      "textPreview": "第 2 节",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "+mn-lt",
+        "color": "#5F6368",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "第 2 节"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "第 2 节",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "color": "#5F6368",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "第 2 节",
+              "fontSize": 12,
+              "color": "#5F6368",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fypc3q1o",
+      "id": "4",
+      "bbox": [
+        58,
+        126,
+        760,
+        486
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#F8F9FA",
+      "lineColor": "#DADCE0",
+      "lineWidth": 1
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxgval03",
+      "id": "5",
+      "bbox": [
+        86,
+        150,
+        706,
+        438
+      ],
+      "geometry": "rect",
+      "text": "class TinyModel:\n    def __init__(self, weight):\n        self.weight = weight\n\n    def forward(self, x):\n        return x * self.weight\n\nmodel = TinyModel(0.5)\nprint(model.forward(4))  # 2.0",
+      "textPreview": "class TinyModel: |     def __init__(self, weight): |         self.weight = weight |  |     def forward(self, x): |         return x * sel...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 9,
+        "lines": [
+          {
+            "index": 1,
+            "text": "class TinyModel:"
+          },
+          {
+            "index": 2,
+            "text": "    def __init__(self, weight):"
+          },
+          {
+            "index": 3,
+            "text": "        self.weight = weight"
+          },
+          {
+            "index": 4,
+            "text": ""
+          },
+          {
+            "index": 5,
+            "text": "    def forward(self, x):"
+          },
+          {
+            "index": 6,
+            "text": "        return x * self.weight"
+          },
+          {
+            "index": 7,
+            "text": ""
+          },
+          {
+            "index": 8,
+            "text": "model = TinyModel(0.5)"
+          },
+          {
+            "index": 9,
+            "text": "print(model.forward(4))  # 2.0"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "class TinyModel:",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "class TinyModel:",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "    def __init__(self, weight):",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    def __init__(self, weight):",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "        self.weight = weight",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "        self.weight = weight",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 5,
+          "text": "    def forward(self, x):",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "    def forward(self, x):",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 6,
+          "text": "        return x * self.weight",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "        return x * self.weight",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 8,
+          "text": "model = TinyModel(0.5)",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "model = TinyModel(0.5)",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 9,
+          "text": "print(model.forward(4))  # 2.0",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "print(model.forward(4))  # 2.0",
+              "fontSize": 19,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h07u50ju",
+      "id": "6",
+      "bbox": [
+        858,
+        146,
+        330,
+        34
+      ],
+      "geometry": "rect",
+      "text": "weight",
+      "textPreview": "weight",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "weight"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "weight",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "weight",
+              "fontSize": 20,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gzydcvi9",
+      "id": "7",
+      "bbox": [
+        858,
+        184,
+        330,
+        72
+      ],
+      "geometry": "rect",
+      "text": "模型对象的参数",
+      "textPreview": "模型对象的参数",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "模型对象的参数"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "模型对象的参数",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "模型对象的参数",
+              "fontSize": 18,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v2lcr61k",
+      "id": "8",
+      "bbox": [
+        858,
+        278,
+        330,
+        34
+      ],
+      "geometry": "rect",
+      "text": "forward",
+      "textPreview": "forward",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#4285F4",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "forward"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "forward",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#4285F4",
+            "bold": true
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "forward",
+              "fontSize": 20,
+              "color": "#4285F4",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a1cby1kz",
+      "id": "9",
+      "bbox": [
+        858,
+        316,
+        330,
+        72
+      ],
+      "geometry": "rect",
+      "text": "定义数据怎样向前计算",
+      "textPreview": "定义数据怎样向前计算",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#202124",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "定义数据怎样向前计算"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "定义数据怎样向前计算",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#202124"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "定义数据怎样向前计算",
+              "fontSize": 18,
+              "color": "#202124"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
